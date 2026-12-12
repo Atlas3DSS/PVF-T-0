@@ -144,8 +144,22 @@
       "false_mirror_pvf": "arm_08b_bs_neg ties/loses to synthetic arm_toy_neg on Tier-2 (4B own held-out errors) OR 0.8B emits < 50% fluent valid format -> park 0.8B BS factory with +1 fail tick.",
       "fold": 2,
       "fold_2_glass_gate": {
-        "files_present": 0,
-        "status": "STAGED_AWAITING_FOLD1"
+        "bit_verdict": 0,
+        "fouls_logged": [
+          "math_qwen4b: t2_08b=0.9672 vs toy=0.9176 (delta=+0.0496), t1_floor=0.9816, s0=0.0"
+        ],
+        "metrics": {
+          "math_qwen4b": {
+            "delta_vs_toy": 0.0496,
+            "s0_diff": 0.0,
+            "t1_floor": 0.9816,
+            "t2_08b_bs": 0.9672,
+            "t2_4b_self": 0.938,
+            "t2_toy": 0.9176
+          }
+        },
+        "mirror_hit": "FALSE_MIRROR",
+        "status": "EVALUATED"
       },
       "prior_p_not_crap": 0.5,
       "prior_shannon_bits": 1.0,
@@ -230,7 +244,7 @@
     "fold_2": "Surgical 1-change counter-test on top foul + 0.8B Plausible-BS Generator Yardstick calibration -> re-gate",
     "fold_3": "Final seed / cross-arch / null confirmation -> HARD STOP: COMMIT_TO_4B_BREAKER or MOVE_TO_SECONDARY_FAIL_TICK"
   },
-  "last_evaluated_utc": "2026-12-12T22:59:34Z",
+  "last_evaluated_utc": "2026-12-12T23:21:45Z",
   "max_folds": 3,
   "prior_policy": "ASSUME_CRAP_UNTIL_GLASS_FALSIFIES_NULL",
   "schema": "atlas_micro_shannon_engine_ledger/v1",
