@@ -182,10 +182,18 @@
       "fold_2_glass_gate": {
         "bit_verdict": 0,
         "fouls_logged": [
+          "phase4_fold2_loop_mode1_qwen4b: ptrap_vs_base=-11.67pp, vs_dirty=-3.33pp",
           "phase4_fold2_loop_mode2_a_qwen4b: s0=0.0, dx=0.0666, y_k3=0.4896 vs y_k1_zeroed=0.3819",
           "phase4_fold2_loop_mode2_b_mirror_qwen4b: s0=0.0, dx=0.0166, y_k3=0.4097 vs y_k1_zeroed=0.3125"
         ],
         "metrics": {
+          "phase4_fold2_loop_mode1_qwen4b": {
+            "base_k1": 0.4167,
+            "dirty": 0.3333,
+            "passed": false,
+            "ptrap_k3": 0.3,
+            "sc3": 0.4667
+          },
           "phase4_fold2_loop_mode2_a_qwen4b": {
             "dx_mcq": 0.0666,
             "passed": false,
@@ -216,7 +224,8 @@
       "fold_2_glass_gate": {
         "bit_verdict": 0,
         "fouls_logged": [
-          "math_qwen4b: best3b=0.8891 vs v0=0.8766, dMI=0.017913"
+          "math_qwen4b: best3b=0.8891 vs v0=0.8766, dMI=0.017913",
+          "science_qwen4b: best3b=0.845 vs v0=0.8467, dMI=0.026691"
         ],
         "metrics": {
           "math_qwen4b": {
@@ -228,6 +237,16 @@
             "ttf_auroc": 0.8777,
             "ttt_auroc": 0.768,
             "v0_auroc": 0.8766
+          },
+          "science_qwen4b": {
+            "best_3bit_auroc": 0.845,
+            "delta_mi_mm_bits": 0.026691,
+            "emp8_auroc": 0.6167,
+            "null_auroc": 0.7208,
+            "tell_a_auroc": 0.82,
+            "ttf_auroc": 0.785,
+            "ttt_auroc": 0.82,
+            "v0_auroc": 0.8467
           }
         },
         "mirror_hit": "FALSE_MIRROR",
@@ -244,7 +263,7 @@
     "fold_2": "Surgical 1-change counter-test on top foul + 0.8B Plausible-BS Generator Yardstick calibration -> re-gate",
     "fold_3": "Final seed / cross-arch / null confirmation -> HARD STOP: COMMIT_TO_4B_BREAKER or MOVE_TO_SECONDARY_FAIL_TICK"
   },
-  "last_evaluated_utc": "2026-12-12T23:21:45Z",
+  "last_evaluated_utc": "2026-12-12T23:43:01Z",
   "max_folds": 3,
   "prior_policy": "ASSUME_CRAP_UNTIL_GLASS_FALSIFIES_NULL",
   "schema": "atlas_micro_shannon_engine_ledger/v1",

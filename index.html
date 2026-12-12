@@ -45,7 +45,7 @@
 <script>
 const BUNDLE = {
   "schema": "atlas_phase4_live_dashboard/v1",
-  "generated_utc": "2026-12-12T23:22:03Z",
+  "generated_utc": "2026-12-12T23:43:26Z",
   "repo_blob_base": "https://github.com/Atlas3DSS/PVF-T-0/blob/main",
   "points": [
     {
@@ -390,6 +390,26 @@ const BUNDLE = {
       "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_xor8_math_qwen4b.json",
       "sha256": "767132ab87c59cc302c151a21e2002a8fa0a5c3bc20555f5cf65e4f643e93bf4",
       "extra": {}
+    },
+    {
+      "id": "phase4_fold2_xor8_science_qwen4b",
+      "fold": 2,
+      "label": "F2 \u00b7 8-State (v0,v+,v-) + 16-Gate Bool (science)",
+      "model": "Qwen3.5-4B",
+      "regime": "Regime 2 (Sonar)",
+      "metric": "Error AUROC",
+      "init_val": 0.8467,
+      "land_val": 0.845,
+      "delta": -0.0017,
+      "x_mcq_init": 0.0,
+      "x_mcq_land": 0.0,
+      "status": "LANDED",
+      "verdict": "FALSE_MIRROR",
+      "fouls": [],
+      "json_relpath": "evidence/phase4_fold2_xor8_science_qwen4b.json",
+      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_xor8_science_qwen4b.json",
+      "sha256": "851000722d7db311a2873c536f21f328f873808693c5ea79bc547566ccd8ee3c",
+      "extra": {}
     }
   ],
   "horizon_512a_points": [
@@ -481,6 +501,53 @@ const BUNDLE = {
         "knee_touch_t": 1
       },
       "url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_xor8_math_qwen4b.json"
+    },
+    {
+      "id": "phase4_fold2_xor8_science_qwen4b",
+      "label": "XOR-8 Touch (science)",
+      "kind": "xor_touch",
+      "data": {
+        "curve": [
+          {
+            "delta_auroc": 0.0,
+            "delta_mi_bits": 0.00478,
+            "error_auroc": 0.8467,
+            "mi_mm_bits": 0.00478,
+            "rel_cost_x": 1.0,
+            "state": "v0_monolithic",
+            "touch_t": 0
+          },
+          {
+            "delta_auroc": -0.0017,
+            "delta_mi_bits": 0.006348,
+            "error_auroc": 0.845,
+            "mi_mm_bits": 0.011128,
+            "rel_cost_x": 1.25,
+            "state": "v0_plus_vp_same",
+            "touch_t": 1
+          },
+          {
+            "delta_auroc": -0.0367,
+            "delta_mi_bits": 0.019456,
+            "error_auroc": 0.81,
+            "mi_mm_bits": 0.024236,
+            "rel_cost_x": 1.25,
+            "state": "v0_plus_vm_flip",
+            "touch_t": 1
+          },
+          {
+            "delta_auroc": -0.06,
+            "delta_mi_bits": 0.007235,
+            "error_auroc": 0.785,
+            "mi_mm_bits": 0.031471,
+            "rel_cost_x": 1.5,
+            "state": "3bit_v0_vp_vm",
+            "touch_t": 2
+          }
+        ],
+        "knee_touch_t": 2
+      },
+      "url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_xor8_science_qwen4b.json"
     }
   ]
 };

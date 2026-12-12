@@ -8,7 +8,7 @@ Every chart in this repository fills **deterministically** from raw GPU measurem
 
 - **Question tested:** Can an off-the-shelf `4B` model (`Qwen3.5-4B` hybrid DeltaNet or `gemma-4-E4B-it` pure Transformer) extend its reasoning horizon and real-benchmark accuracy **without degrading general capability (`|Delta X_mcq| <= 5 pp`)** and without hiding test-time compute?
 - **How to read every row:** Hollow circle (`○`) = **Init** (frozen baseline or exact matched control). Solid dot (`●`) = **Land** (measured GPU result). **Green** = passed pre-committed falsification gate (`TRUE_MIRROR`). **Red** = failed gate (`FALSE_MIRROR`, exact foul logged). **Amber** = running on GPU right now.
-- **Current verified state (`2026-12-12T23:22:03Z`):** `12` landed tests (`5` green, `7` red), `4` in-flight on GPU.
+- **Current verified state (`2026-12-12T23:43:26Z`):** `13` landed tests (`5` green, `8` red), `4` in-flight on GPU.
 - **Click any dot** in the [interactive GitHub Pages dashboard](https://atlas3dss.github.io/PVF-T-0/) or the index table below to open its exact SHA-256-verified JSON evidence file.
 - **Honest screening limits:** Fast Fold-1/Fold-2 screening uses compact slices (`X_mcq` `n = 60`, `1.67 pp/item`; synthetic depths `n = 12–16/depth`; `GSM8K`/`MMLU-Pro` `n = 200`; `MBPP` `n = 160`) and public benchmarks (`GSM8K`/`MBPP`) overlap with web pretraining. Any Fold-3 finalist requires larger held-out verification (`n >= 500`) plus unseen counterfactual flips (`G^-`) to rule out variance and pretraining recall.
 
@@ -46,6 +46,7 @@ Every chart in this repository fills **deterministically** from raw GPU measurem
 | [🔴 `phase4_fold2_loop_mode2_a_qwen4b`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_loop_mode2_a_qwen4b.json) | F2 | F2 · Mode-2 Silent early_half Loop K=3 vs K=1 (fold2_loop_mode2_a_qwen4b) | `Qwen3.5-4B` | Silent State Y_all | 38.2% | 49.0% | +10.8 pp | 68.3% → 61.7% | `5a05ba5b81` |
 | [🔴 `phase4_fold2_loop_mode2_b_mirror_qwen4b`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_loop_mode2_b_mirror_qwen4b.json) | F2 | F2 · Mode-2 Silent early_half Loop K=3 vs K=1 (fold2_loop_mode2_b_mirror_qwen4b) | `Qwen3.5-4B` | Silent State Y_all | 31.2% | 41.0% | +9.7 pp | 68.3% → 66.7% | `01fe1eca99` |
 | [🔴 `phase4_fold2_xor8_math_qwen4b`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_xor8_math_qwen4b.json) | F2 | F2 · 8-State (v0,v+,v-) + 16-Gate Bool (math) | `Qwen3.5-4B` | Error AUROC | 87.7% | 88.9% | +1.2 pp | 0.0% → 0.0% | `767132ab87` |
+| [🔴 `phase4_fold2_xor8_science_qwen4b`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_xor8_science_qwen4b.json) | F2 | F2 · 8-State (v0,v+,v-) + 16-Gate Bool (science) | `Qwen3.5-4B` | Error AUROC | 84.7% | 84.5% | -0.2 pp | 0.0% → 0.0% | `851000722d` |
 
 ---
 
