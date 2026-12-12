@@ -14,4 +14,4 @@ This repository is the live output of a **Centaur** workflow: a human researcher
    - **Regime 1 (Pure Neural `0`-CoT)** is plotted strictly separately from **Regime 2 (Tool / Verifier / Scaffold)** so test-time compute is never misrepresented as zero-thought depth.
 5. **Show failures alongside wins:** Every red dot stays in the chart with its exact foul string and raw JSON link so other teams do not repeat dead ends.
 
-*Last deterministic sync: `2026-12-12T19:43:46Z` · Back to [`README.md`](README.md) · Machine contract: [`AGENT.md`](AGENT.md)*
+*Last deterministic sync: `2026-12-12T20:00:46Z` · Back to [`README.md`](README.md) · Machine contract: [`AGENT.md`](AGENT.md)*

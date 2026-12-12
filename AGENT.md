@@ -33,4 +33,4 @@ All individual components build on or benchmark directly against published liter
 - **Weak/amateur hard-negative generation:** Sheng et al., *Regularized Contrastive Decoding* (EMNLP 2025); Wang et al., *CARE* (`arXiv:2512.19554`)
 - **Recurrent depth & fast/slow routing:** Geiping et al., *Huginn* (`arXiv:2502.05171`, 2025); Su et al., *Dualformer* (`arXiv:2410.09918`, 2024); Chen et al., *ReConcile* (2024); *T1* (`arXiv:2504.04718`, ICLR 2026); Deng et al., *iCoT-SI* (`arXiv:2405.14838`, 2024)
 
-*Last deterministic sync: `2026-12-12T19:43:46Z` · Back to [`README.md`](README.md) · Centaur protocol: [`CENTAUR.md`](CENTAUR.md)*
+*Last deterministic sync: `2026-12-12T20:00:46Z` · Back to [`README.md`](README.md) · Centaur protocol: [`CENTAUR.md`](CENTAUR.md)*

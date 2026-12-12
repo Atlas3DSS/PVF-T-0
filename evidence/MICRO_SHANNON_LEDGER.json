@@ -16,7 +16,14 @@
           "hh10_vs_ctrl10_d16_delta": 0.4375,
           "hh10_vs_ctrl10_d32_delta": 0.0,
           "hh10_x_mcq": 0.5833,
-          "hh14": null
+          "hh14": {
+            "beta_gt1_frac": 0.064788,
+            "clamp_max_drop": 0.125,
+            "d16": 1.0,
+            "d32": 0.5,
+            "d32_vs_ctrl10": -0.0625,
+            "x_mcq": 0.5833
+          }
         },
         "mirror_hit": "TRUE_MIRROR",
         "status": "EVALUATED"
@@ -167,7 +174,7 @@
     "fold_2": "Surgical 1-change counter-test on top foul + 0.8B Plausible-BS Generator Yardstick calibration -> re-gate",
     "fold_3": "Final seed / cross-arch / null confirmation -> HARD STOP: COMMIT_TO_4B_BREAKER or MOVE_TO_SECONDARY_FAIL_TICK"
   },
-  "last_evaluated_utc": "2026-12-12T19:34:17Z",
+  "last_evaluated_utc": "2026-12-12T20:00:10Z",
   "max_folds": 3,
   "prior_policy": "ASSUME_CRAP_UNTIL_GLASS_FALSIFIES_NULL",
   "schema": "atlas_micro_shannon_engine_ledger/v1",

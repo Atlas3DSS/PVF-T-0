@@ -1,6 +1,6 @@
 {
   "cmm_curves": [],
-  "generated_utc": "2026-12-12T19:43:46Z",
+  "generated_utc": "2026-12-12T20:00:46Z",
   "horizon_512a_points": [
     {
       "id": "C1_HH10_PARITY",
@@ -70,24 +70,24 @@
       "x_mcq_land": 0.5833
     },
     {
-      "delta": null,
+      "delta": -0.0625,
       "extra": {},
       "fold": 1,
       "fouls": [],
-      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json",
+      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c1_hh_14k_lr25e3_4b.json",
       "id": "C1_HH14_D32",
       "init_val": 0.5625,
-      "json_relpath": null,
+      "json_relpath": "evidence/phase4_ac4b_c1_hh_14k_lr25e3_4b.json",
       "label": "C1b \u00b7 Zero-Init HH 14K lr=2.5e-2 (Parity d=32)",
-      "land_val": null,
+      "land_val": 0.5,
       "metric": "OOD Parity d=32",
       "model": "Qwen3.5-4B",
       "regime": "Regime 1 (0-CoT)",
-      "sha256": null,
-      "status": "IN_FLIGHT",
-      "verdict": "PENDING",
-      "x_mcq_init": 0.7,
-      "x_mcq_land": null
+      "sha256": "28caa7b26d15fec9d2bbe91be22ed80d3f48ca310d4226ed38f01fe3524dda32",
+      "status": "LANDED",
+      "verdict": "FALSE_MIRROR",
+      "x_mcq_init": 0.7167,
+      "x_mcq_land": 0.5833
     },
     {
       "delta": null,
@@ -324,24 +324,26 @@
       "x_mcq_land": 0.0
     },
     {
-      "delta": null,
+      "delta": 0.1077,
       "extra": {},
       "fold": 2,
-      "fouls": [],
-      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json",
-      "id": "F2_LOOP_M2A_4B",
-      "init_val": null,
-      "json_relpath": null,
-      "label": "F2 \u00b7 Mode-2 Silent early_half Loop K<=3 Leak-Free (#4843)",
-      "land_val": null,
+      "fouls": [
+        "s0=0.0 dx=0.0666 dy=+0.1077"
+      ],
+      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_loop_mode2_a_qwen4b.json",
+      "id": "phase4_fold2_loop_mode2_a_qwen4b",
+      "init_val": 0.3819,
+      "json_relpath": "evidence/phase4_fold2_loop_mode2_a_qwen4b.json",
+      "label": "F2 \u00b7 Mode-2 Silent early_half Loop K=3 vs K=1 (fold2_loop_mode2_a_qwen4b)",
+      "land_val": 0.4896,
       "metric": "Silent State Y_all",
       "model": "Qwen3.5-4B",
       "regime": "Regime 1 (0-CoT)",
-      "sha256": null,
-      "status": "IN_FLIGHT",
-      "verdict": "PENDING",
-      "x_mcq_init": null,
-      "x_mcq_land": null
+      "sha256": "5a05ba5b81d53021e444b83b2f38e2b74ed91ea06e9cbc373492efe230a833b7",
+      "status": "LANDED",
+      "verdict": "FALSE_MIRROR",
+      "x_mcq_init": 0.6833,
+      "x_mcq_land": 0.6167
     },
     {
       "delta": null,

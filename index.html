@@ -45,7 +45,7 @@
 <script>
 const BUNDLE = {
   "schema": "atlas_phase4_live_dashboard/v1",
-  "generated_utc": "2026-12-12T19:43:46Z",
+  "generated_utc": "2026-12-12T20:00:46Z",
   "repo_blob_base": "https://github.com/Atlas3DSS/PVF-T-0/blob/main",
   "points": [
     {
@@ -81,16 +81,16 @@ const BUNDLE = {
       "regime": "Regime 1 (0-CoT)",
       "metric": "OOD Parity d=32",
       "init_val": 0.5625,
-      "land_val": null,
-      "delta": null,
-      "x_mcq_init": 0.7,
-      "x_mcq_land": null,
-      "status": "IN_FLIGHT",
-      "verdict": "PENDING",
+      "land_val": 0.5,
+      "delta": -0.0625,
+      "x_mcq_init": 0.7167,
+      "x_mcq_land": 0.5833,
+      "status": "LANDED",
+      "verdict": "FALSE_MIRROR",
       "fouls": [],
-      "json_relpath": null,
-      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json",
-      "sha256": null,
+      "json_relpath": "evidence/phase4_ac4b_c1_hh_14k_lr25e3_4b.json",
+      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c1_hh_14k_lr25e3_4b.json",
+      "sha256": "28caa7b26d15fec9d2bbe91be22ed80d3f48ca310d4226ed38f01fe3524dda32",
       "extra": {}
     },
     {
@@ -328,23 +328,25 @@ const BUNDLE = {
       "extra": {}
     },
     {
-      "id": "F2_LOOP_M2A_4B",
+      "id": "phase4_fold2_loop_mode2_a_qwen4b",
       "fold": 2,
-      "label": "F2 \u00b7 Mode-2 Silent early_half Loop K<=3 Leak-Free (#4843)",
+      "label": "F2 \u00b7 Mode-2 Silent early_half Loop K=3 vs K=1 (fold2_loop_mode2_a_qwen4b)",
       "model": "Qwen3.5-4B",
       "regime": "Regime 1 (0-CoT)",
       "metric": "Silent State Y_all",
-      "init_val": null,
-      "land_val": null,
-      "delta": null,
-      "x_mcq_init": null,
-      "x_mcq_land": null,
-      "status": "IN_FLIGHT",
-      "verdict": "PENDING",
-      "fouls": [],
-      "json_relpath": null,
-      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json",
-      "sha256": null,
+      "init_val": 0.3819,
+      "land_val": 0.4896,
+      "delta": 0.1077,
+      "x_mcq_init": 0.6833,
+      "x_mcq_land": 0.6167,
+      "status": "LANDED",
+      "verdict": "FALSE_MIRROR",
+      "fouls": [
+        "s0=0.0 dx=0.0666 dy=+0.1077"
+      ],
+      "json_relpath": "evidence/phase4_fold2_loop_mode2_a_qwen4b.json",
+      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_loop_mode2_a_qwen4b.json",
+      "sha256": "5a05ba5b81d53021e444b83b2f38e2b74ed91ea06e9cbc373492efe230a833b7",
       "extra": {}
     },
     {

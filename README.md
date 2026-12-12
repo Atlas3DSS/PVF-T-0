@@ -8,7 +8,7 @@ Every chart in this repository fills **deterministically** from raw GPU measurem
 
 - **Question tested:** Can an off-the-shelf `4B` model (`Qwen3.5-4B` hybrid DeltaNet or `gemma-4-E4B-it` pure Transformer) extend its reasoning horizon and real-benchmark accuracy **without degrading general capability (`|Delta X_mcq| <= 5 pp`)** and without hiding test-time compute?
 - **How to read every row:** Hollow circle (`○`) = **Init** (frozen baseline or exact matched control). Solid dot (`●`) = **Land** (measured GPU result). **Green** = passed pre-committed falsification gate (`TRUE_MIRROR`). **Red** = failed gate (`FALSE_MIRROR`, exact foul logged). **Amber** = running on GPU right now.
-- **Current verified state (`2026-12-12T19:43:46Z`):** `6` landed tests (`3` green, `3` red), `9` in-flight on GPU.
+- **Current verified state (`2026-12-12T20:00:46Z`):** `8` landed tests (`3` green, `5` red), `7` in-flight on GPU.
 - **Click any dot** in the [interactive GitHub Pages dashboard](https://atlas3dss.github.io/PVF-T-0/) or the index table below to open its exact SHA-256-verified JSON evidence file.
 
 ---
@@ -30,7 +30,7 @@ Every chart in this repository fills **deterministically** from raw GPU measurem
 | Dot | Fold | Test | Model | Metric | Init | Land | Delta | `X_mcq` (`Init -> Land`) | SHA-256 |
 |---|---|---|---|---|---:|---:|---:|---|---|
 | [🟢 `C1_HH10_D16`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c1_hh_ctrl_10k_4b.json) | F1 | C1 · Zero-Init HH 10K vs Matched Ctrl (Parity d=16) | `Qwen3.5-4B` | OOD Parity d=16 | 56.2% | 100.0% | +43.8 pp | 70.0% → 58.3% | `7d099b7be2` |
-| [🟡 `C1_HH14_D32`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json) | F1 | C1b · Zero-Init HH 14K lr=2.5e-2 (Parity d=32) | `Qwen3.5-4B` | OOD Parity d=32 | 56.2% | *in-flight* | — | — | *pending* |
+| [🔴 `C1_HH14_D32`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c1_hh_14k_lr25e3_4b.json) | F1 | C1b · Zero-Init HH 14K lr=2.5e-2 (Parity d=32) | `Qwen3.5-4B` | OOD Parity d=32 | 56.2% | 50.0% | -6.2 pp | 71.7% → 58.3% | `28caa7b26d` |
 | [🟡 `C2_EH3_4B`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json) | F1 | C2a · early_half aLoRA 3-Seed OOD MMLU-200 | `Qwen3.5-4B` | OOD MMLU-Pro AUROC | — | *in-flight* | — | — | *pending* |
 | [🟡 `C2_EH2_G4`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json) | F1 | C2b · early_half aLoRA 2-Seed OOD MMLU-200 | `gemma-4-E4B-it` | OOD MMLU-Pro AUROC | — | *in-flight* | — | — | *pending* |
 | [🟡 `C3_PASS1_4B`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json) | F1 | C3 · Real GSM8K aLoRA -> Pass@1 (Qwen3.5-4B) | `Qwen3.5-4B` | GSM8K-200 Pass@1 | — | *in-flight* | — | — | *pending* |
@@ -42,7 +42,7 @@ Every chart in this repository fills **deterministically** from raw GPU measurem
 | [🔴 `C5_GSM_4B`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c5_icot_replay_qwen4b.json) | F1 | C5 · iCoT-SI Real GSM8K Strict 0-CoT (Qwen3.5-4B) [FT-23 X-Leak] | `Qwen3.5-4B` | GSM8K-200 0-CoT Acc | 5.5% | 21.5% | +16.0 pp | 66.7% → 93.3% | `3456e6605c` |
 | [🔴 `C5_GSM_G4`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c5_icot_replay_gemma4.json) | F1 | C5 · iCoT-SI Real GSM8K Strict 0-CoT (gemma-4-E4B-it) [FT-23 X-Leak] | `gemma-4-E4B-it` | GSM8K-200 0-CoT Acc | 17.0% | 21.0% | +4.0 pp | 70.0% → 93.3% | `db51b419d3` |
 | [🟡 `F2_2X2_4B`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json) | F2 | F2 · Within-Host 2x2 + WW + 16-Gate Bool + CMM Knee (#4842) | `Qwen3.5-4B` | Math/Sci Acc | — | *in-flight* | — | 0.0% → 0.0% | *pending* |
-| [🟡 `F2_LOOP_M2A_4B`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json) | F2 | F2 · Mode-2 Silent early_half Loop K<=3 Leak-Free (#4843) | `Qwen3.5-4B` | Silent State Y_all | — | *in-flight* | — | — | *pending* |
+| [🔴 `phase4_fold2_loop_mode2_a_qwen4b`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_loop_mode2_a_qwen4b.json) | F2 | F2 · Mode-2 Silent early_half Loop K=3 vs K=1 (fold2_loop_mode2_a_qwen4b) | `Qwen3.5-4B` | Silent State Y_all | 38.2% | 49.0% | +10.8 pp | 68.3% → 61.7% | `5a05ba5b81` |
 | [🟡 `F2_XOR8_MATH_4B`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json) | F2 | F2 · 8-State (v0,v+,v-) + 16-Gate Bool + CMM Knee (#4844) | `Qwen3.5-4B` | Error AUROC | — | *in-flight* | — | 0.0% → 0.0% | *pending* |
 
 ---
