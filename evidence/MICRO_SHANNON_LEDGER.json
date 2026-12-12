@@ -149,8 +149,22 @@
       "false_mirror_pvf": "Mode 1 ties/loses to dirty_multithink or base_k1; Mode 2 K=3 ties K=1 loop-zeroed break (< +5 pp) or Arm B mirror-merge collapses vs Arm A -> +1 fail tick.",
       "fold": 2,
       "fold_2_glass_gate": {
-        "files_present": 0,
-        "status": "STAGED_AWAITING_FOLD1"
+        "bit_verdict": 0,
+        "fouls_logged": [
+          "phase4_fold2_loop_mode2_a_qwen4b: s0=0.0, dx=0.0666, y_k3=0.4896 vs y_k1_zeroed=0.3819"
+        ],
+        "metrics": {
+          "phase4_fold2_loop_mode2_a_qwen4b": {
+            "dx_mcq": 0.0666,
+            "passed": false,
+            "s0_diff": 0.0,
+            "y_k1_zeroed": 0.3819,
+            "y_k2": 0.5069,
+            "y_k3": 0.4896
+          }
+        },
+        "mirror_hit": "FALSE_MIRROR",
+        "status": "EVALUATED"
       },
       "prior_p_not_crap": 0.5,
       "prior_shannon_bits": 1.0,
@@ -174,7 +188,7 @@
     "fold_2": "Surgical 1-change counter-test on top foul + 0.8B Plausible-BS Generator Yardstick calibration -> re-gate",
     "fold_3": "Final seed / cross-arch / null confirmation -> HARD STOP: COMMIT_TO_4B_BREAKER or MOVE_TO_SECONDARY_FAIL_TICK"
   },
-  "last_evaluated_utc": "2026-12-12T20:00:10Z",
+  "last_evaluated_utc": "2026-12-12T20:00:57Z",
   "max_folds": 3,
   "prior_policy": "ASSUME_CRAP_UNTIL_GLASS_FALSIFIES_NULL",
   "schema": "atlas_micro_shannon_engine_ledger/v1",
