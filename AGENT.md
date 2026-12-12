@@ -23,6 +23,7 @@ sha256sum -c SHA256SUMS.txt
 2. **Two-sided capability lock (`|Delta X_mcq| <= 0.05`):** Catches both catastrophic forgetting (`X_mcq` drop) and replay contamination (`X_mcq` inflation).
 3. **Bit-exact `k = 0` / `s = 0` toggle:** Adapter/loop interventions must prove `max_abs_logit_diff_vs_frozen_base == 0.0` when disabled.
 4. **Sterility lock:** Export fails closed if any local host path, private user ID, or credential token pattern appears in any emitted JSON, SVG, HTML, or Markdown file.
+5. **Explicit statistical & contamination limits:** Fast screening sample sizes (`X_mcq` `n = 60`, synthetic `n = 12–16/depth`, real benchmarks `n = 160–200`) carry finite-sample variance (`±1.67 pp` per item on `X_mcq`), and public `GSM8K`/`MBPP` distributions overlap with web pretraining. Promotion past screening requires `n >= 500` held-out validation and dynamic counterfactual flip tests (`G^-`).
 
 ## 3. Upstream Peer Credits
 
@@ -33,4 +34,4 @@ All individual components build on or benchmark directly against published liter
 - **Weak/amateur hard-negative generation:** Sheng et al., *Regularized Contrastive Decoding* (EMNLP 2025); Wang et al., *CARE* (`arXiv:2512.19554`)
 - **Recurrent depth & fast/slow routing:** Geiping et al., *Huginn* (`arXiv:2502.05171`, 2025); Su et al., *Dualformer* (`arXiv:2410.09918`, 2024); Chen et al., *ReConcile* (2024); *T1* (`arXiv:2504.04718`, ICLR 2026); Deng et al., *iCoT-SI* (`arXiv:2405.14838`, 2024)
 
-*Last deterministic sync: `2026-12-12T20:01:18Z` · Back to [`README.md`](README.md) · Centaur protocol: [`CENTAUR.md`](CENTAUR.md)*
+*Last deterministic sync: `2026-12-12T20:37:27Z` · Back to [`README.md`](README.md) · Centaur protocol: [`CENTAUR.md`](CENTAUR.md)*
