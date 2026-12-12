@@ -151,7 +151,8 @@
       "fold_2_glass_gate": {
         "bit_verdict": 0,
         "fouls_logged": [
-          "phase4_fold2_loop_mode2_a_qwen4b: s0=0.0, dx=0.0666, y_k3=0.4896 vs y_k1_zeroed=0.3819"
+          "phase4_fold2_loop_mode2_a_qwen4b: s0=0.0, dx=0.0666, y_k3=0.4896 vs y_k1_zeroed=0.3819",
+          "phase4_fold2_loop_mode2_b_mirror_qwen4b: s0=0.0, dx=0.0166, y_k3=0.4097 vs y_k1_zeroed=0.3125"
         ],
         "metrics": {
           "phase4_fold2_loop_mode2_a_qwen4b": {
@@ -161,6 +162,14 @@
             "y_k1_zeroed": 0.3819,
             "y_k2": 0.5069,
             "y_k3": 0.4896
+          },
+          "phase4_fold2_loop_mode2_b_mirror_qwen4b": {
+            "dx_mcq": 0.0166,
+            "passed": false,
+            "s0_diff": 0.0,
+            "y_k1_zeroed": 0.3125,
+            "y_k2": 0.4028,
+            "y_k3": 0.4097
           }
         },
         "mirror_hit": "FALSE_MIRROR",
@@ -188,7 +197,7 @@
     "fold_2": "Surgical 1-change counter-test on top foul + 0.8B Plausible-BS Generator Yardstick calibration -> re-gate",
     "fold_3": "Final seed / cross-arch / null confirmation -> HARD STOP: COMMIT_TO_4B_BREAKER or MOVE_TO_SECONDARY_FAIL_TICK"
   },
-  "last_evaluated_utc": "2026-12-12T20:26:37Z",
+  "last_evaluated_utc": "2026-12-12T21:10:31Z",
   "max_folds": 3,
   "prior_policy": "ASSUME_CRAP_UNTIL_GLASS_FALSIFIES_NULL",
   "schema": "atlas_micro_shannon_engine_ledger/v1",

@@ -1,6 +1,6 @@
 {
   "cmm_curves": [],
-  "generated_utc": "2026-12-12T20:37:27Z",
+  "generated_utc": "2026-12-12T21:10:52Z",
   "horizon_512a_points": [
     {
       "id": "C1_HH10_PARITY",
@@ -344,6 +344,28 @@
       "verdict": "FALSE_MIRROR",
       "x_mcq_init": 0.6833,
       "x_mcq_land": 0.6167
+    },
+    {
+      "delta": 0.0972,
+      "extra": {},
+      "fold": 2,
+      "fouls": [
+        "s0=0.0 dx=0.0166 dy=+0.0972"
+      ],
+      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_loop_mode2_b_mirror_qwen4b.json",
+      "id": "phase4_fold2_loop_mode2_b_mirror_qwen4b",
+      "init_val": 0.3125,
+      "json_relpath": "evidence/phase4_fold2_loop_mode2_b_mirror_qwen4b.json",
+      "label": "F2 \u00b7 Mode-2 Silent early_half Loop K=3 vs K=1 (fold2_loop_mode2_b_mirror_qwen4b)",
+      "land_val": 0.4097,
+      "metric": "Silent State Y_all",
+      "model": "Qwen3.5-4B",
+      "regime": "Regime 1 (0-CoT)",
+      "sha256": "01fe1eca99b5e13226342f768661f8632286ce6dad60997a9c477ac1e4194d98",
+      "status": "LANDED",
+      "verdict": "FALSE_MIRROR",
+      "x_mcq_init": 0.6833,
+      "x_mcq_land": 0.6667
     },
     {
       "delta": null,

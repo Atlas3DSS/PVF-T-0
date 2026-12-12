@@ -45,7 +45,7 @@
 <script>
 const BUNDLE = {
   "schema": "atlas_phase4_live_dashboard/v1",
-  "generated_utc": "2026-12-12T20:37:27Z",
+  "generated_utc": "2026-12-12T21:10:52Z",
   "repo_blob_base": "https://github.com/Atlas3DSS/PVF-T-0/blob/main",
   "points": [
     {
@@ -347,6 +347,28 @@ const BUNDLE = {
       "json_relpath": "evidence/phase4_fold2_loop_mode2_a_qwen4b.json",
       "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_loop_mode2_a_qwen4b.json",
       "sha256": "5a05ba5b81d53021e444b83b2f38e2b74ed91ea06e9cbc373492efe230a833b7",
+      "extra": {}
+    },
+    {
+      "id": "phase4_fold2_loop_mode2_b_mirror_qwen4b",
+      "fold": 2,
+      "label": "F2 \u00b7 Mode-2 Silent early_half Loop K=3 vs K=1 (fold2_loop_mode2_b_mirror_qwen4b)",
+      "model": "Qwen3.5-4B",
+      "regime": "Regime 1 (0-CoT)",
+      "metric": "Silent State Y_all",
+      "init_val": 0.3125,
+      "land_val": 0.4097,
+      "delta": 0.0972,
+      "x_mcq_init": 0.6833,
+      "x_mcq_land": 0.6667,
+      "status": "LANDED",
+      "verdict": "FALSE_MIRROR",
+      "fouls": [
+        "s0=0.0 dx=0.0166 dy=+0.0972"
+      ],
+      "json_relpath": "evidence/phase4_fold2_loop_mode2_b_mirror_qwen4b.json",
+      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_loop_mode2_b_mirror_qwen4b.json",
+      "sha256": "01fe1eca99b5e13226342f768661f8632286ce6dad60997a9c477ac1e4194d98",
       "extra": {}
     },
     {
