@@ -1,0 +1,491 @@
+{
+  "analysis_8state": {
+    "base_truth_rate": 0.4167,
+    "boolean_operators_heldout": {
+      "op0_v0_monolithic": {
+        "accept_rate": 0.8667,
+        "accepted_truth_precision": 0.4808,
+        "binary_acc": 0.55,
+        "error_auroc": 0.8766
+      },
+      "op1_xnor_same_agree": {
+        "accept_rate": 0.85,
+        "accepted_truth_precision": 0.4902,
+        "binary_acc": 0.5667,
+        "error_auroc": 0.8514
+      },
+      "op2_xor_counterfactual_flip": {
+        "accept_rate": 0.8667,
+        "accepted_truth_precision": 0.4808,
+        "binary_acc": 0.55,
+        "error_auroc": 0.8891
+      },
+      "op3_holo_xnor_and_xor_ttf": {
+        "accept_rate": 0.85,
+        "accepted_truth_precision": 0.4902,
+        "binary_acc": 0.5667,
+        "error_auroc": 0.8777
+      },
+      "op4_xor3_parity": {
+        "accept_rate": 0.8667,
+        "accepted_truth_precision": 0.4808,
+        "binary_acc": 0.55,
+        "error_auroc": 0.6143
+      },
+      "op5_naive_ttt_accept": {
+        "accept_rate": 0.0,
+        "accepted_truth_precision": null,
+        "binary_acc": 0.5833,
+        "error_auroc": 0.768
+      },
+      "op6_empirical_8state_cv": {
+        "accept_rate": 0.85,
+        "accepted_truth_precision": 0.4902,
+        "binary_acc": 0.5667,
+        "error_auroc": 0.6286
+      }
+    },
+    "cmm_touch_probe_marginal_curve": {
+      "curve": [
+        {
+          "delta_auroc": 0.0,
+          "delta_mi_bits": 0.100584,
+          "error_auroc": 0.8766,
+          "mi_mm_bits": 0.100584,
+          "rel_cost_x": 1.0,
+          "state": "v0_monolithic",
+          "touch_t": 0
+        },
+        {
+          "delta_auroc": -0.0252,
+          "delta_mi_bits": 0.015778,
+          "error_auroc": 0.8514,
+          "mi_mm_bits": 0.116362,
+          "rel_cost_x": 1.25,
+          "state": "v0_plus_vp_same",
+          "touch_t": 1
+        },
+        {
+          "delta_auroc": 0.0125,
+          "delta_mi_bits": 0.002507,
+          "error_auroc": 0.8891,
+          "mi_mm_bits": 0.103091,
+          "rel_cost_x": 1.25,
+          "state": "v0_plus_vm_flip",
+          "touch_t": 1
+        },
+        {
+          "delta_auroc": -0.0114,
+          "delta_mi_bits": 0.002135,
+          "error_auroc": 0.8777,
+          "mi_mm_bits": 0.118497,
+          "rel_cost_x": 1.5,
+          "state": "3bit_v0_vp_vm",
+          "touch_t": 2
+        }
+      ],
+      "knee_touch_t": 1
+    },
+    "exhaustive_16_boolean_gates": {
+      "pair_v0_vm_counterfactual": {
+        "all_16_gates": {
+          "0000_FALSE": {
+            "binary_acc": 0.4167,
+            "error_auroc": 0.5,
+            "fire_rate": 0.0
+          },
+          "0001_AND": {
+            "binary_acc": 0.4167,
+            "error_auroc": 0.5,
+            "fire_rate": 0.0
+          },
+          "0010_A_AND_NOT_B": {
+            "binary_acc": 0.45,
+            "error_auroc": 0.3857,
+            "fire_rate": 0.8667
+          },
+          "0011_A": {
+            "binary_acc": 0.45,
+            "error_auroc": 0.3857,
+            "fire_rate": 0.8667
+          },
+          "0100_NOT_A_AND_B": {
+            "binary_acc": 0.4167,
+            "error_auroc": 0.5,
+            "fire_rate": 0.0
+          },
+          "0101_B": {
+            "binary_acc": 0.4167,
+            "error_auroc": 0.5,
+            "fire_rate": 0.0
+          },
+          "0110_XOR": {
+            "binary_acc": 0.45,
+            "error_auroc": 0.3857,
+            "fire_rate": 0.8667
+          },
+          "0111_OR": {
+            "binary_acc": 0.45,
+            "error_auroc": 0.3857,
+            "fire_rate": 0.8667
+          },
+          "1000_NOR": {
+            "binary_acc": 0.55,
+            "error_auroc": 0.6143,
+            "fire_rate": 0.1333
+          },
+          "1001_XNOR": {
+            "binary_acc": 0.55,
+            "error_auroc": 0.6143,
+            "fire_rate": 0.1333
+          },
+          "1010_NOT_B": {
+            "binary_acc": 0.5833,
+            "error_auroc": 0.5,
+            "fire_rate": 1.0
+          },
+          "1011_A_OR_NOT_B": {
+            "binary_acc": 0.5833,
+            "error_auroc": 0.5,
+            "fire_rate": 1.0
+          },
+          "1100_NOT_A": {
+            "binary_acc": 0.55,
+            "error_auroc": 0.6143,
+            "fire_rate": 0.1333
+          },
+          "1101_NOT_A_OR_B": {
+            "binary_acc": 0.55,
+            "error_auroc": 0.6143,
+            "fire_rate": 0.1333
+          },
+          "1110_NAND": {
+            "binary_acc": 0.5833,
+            "error_auroc": 0.5,
+            "fire_rate": 1.0
+          },
+          "1111_TRUE": {
+            "binary_acc": 0.5833,
+            "error_auroc": 0.5,
+            "fire_rate": 1.0
+          }
+        },
+        "cal_selected_test_metrics": {
+          "binary_acc": 0.55,
+          "error_auroc": 0.6143,
+          "fire_rate": 0.1333
+        },
+        "cal_selected_winner": "1000_NOR"
+      },
+      "pair_v0_vp_same_truth": {
+        "all_16_gates": {
+          "0000_FALSE": {
+            "binary_acc": 0.4167,
+            "error_auroc": 0.5,
+            "fire_rate": 0.0
+          },
+          "0001_AND": {
+            "binary_acc": 0.4333,
+            "error_auroc": 0.3714,
+            "fire_rate": 0.85
+          },
+          "0010_A_AND_NOT_B": {
+            "binary_acc": 0.4333,
+            "error_auroc": 0.5143,
+            "fire_rate": 0.0167
+          },
+          "0011_A": {
+            "binary_acc": 0.45,
+            "error_auroc": 0.3857,
+            "fire_rate": 0.8667
+          },
+          "0100_NOT_A_AND_B": {
+            "binary_acc": 0.5333,
+            "error_auroc": 0.6,
+            "fire_rate": 0.1167
+          },
+          "0101_B": {
+            "binary_acc": 0.55,
+            "error_auroc": 0.4714,
+            "fire_rate": 0.9667
+          },
+          "0110_XOR": {
+            "binary_acc": 0.55,
+            "error_auroc": 0.6143,
+            "fire_rate": 0.1333
+          },
+          "0111_OR": {
+            "binary_acc": 0.5667,
+            "error_auroc": 0.4857,
+            "fire_rate": 0.9833
+          },
+          "1000_NOR": {
+            "binary_acc": 0.4333,
+            "error_auroc": 0.5143,
+            "fire_rate": 0.0167
+          },
+          "1001_XNOR": {
+            "binary_acc": 0.45,
+            "error_auroc": 0.3857,
+            "fire_rate": 0.8667
+          },
+          "1010_NOT_B": {
+            "binary_acc": 0.45,
+            "error_auroc": 0.5286,
+            "fire_rate": 0.0333
+          },
+          "1011_A_OR_NOT_B": {
+            "binary_acc": 0.4667,
+            "error_auroc": 0.4,
+            "fire_rate": 0.8833
+          },
+          "1100_NOT_A": {
+            "binary_acc": 0.55,
+            "error_auroc": 0.6143,
+            "fire_rate": 0.1333
+          },
+          "1101_NOT_A_OR_B": {
+            "binary_acc": 0.5667,
+            "error_auroc": 0.4857,
+            "fire_rate": 0.9833
+          },
+          "1110_NAND": {
+            "binary_acc": 0.5667,
+            "error_auroc": 0.6286,
+            "fire_rate": 0.15
+          },
+          "1111_TRUE": {
+            "binary_acc": 0.5833,
+            "error_auroc": 0.5,
+            "fire_rate": 1.0
+          }
+        },
+        "cal_selected_test_metrics": {
+          "binary_acc": 0.5667,
+          "error_auroc": 0.6286,
+          "fire_rate": 0.15
+        },
+        "cal_selected_winner": "1110_NAND"
+      },
+      "pair_vp_vm_cross": {
+        "all_16_gates": {
+          "0000_FALSE": {
+            "binary_acc": 0.4167,
+            "error_auroc": 0.5,
+            "fire_rate": 0.0
+          },
+          "0001_AND": {
+            "binary_acc": 0.4167,
+            "error_auroc": 0.5,
+            "fire_rate": 0.0
+          },
+          "0010_A_AND_NOT_B": {
+            "binary_acc": 0.55,
+            "error_auroc": 0.4714,
+            "fire_rate": 0.9667
+          },
+          "0011_A": {
+            "binary_acc": 0.55,
+            "error_auroc": 0.4714,
+            "fire_rate": 0.9667
+          },
+          "0100_NOT_A_AND_B": {
+            "binary_acc": 0.4167,
+            "error_auroc": 0.5,
+            "fire_rate": 0.0
+          },
+          "0101_B": {
+            "binary_acc": 0.4167,
+            "error_auroc": 0.5,
+            "fire_rate": 0.0
+          },
+          "0110_XOR": {
+            "binary_acc": 0.55,
+            "error_auroc": 0.4714,
+            "fire_rate": 0.9667
+          },
+          "0111_OR": {
+            "binary_acc": 0.55,
+            "error_auroc": 0.4714,
+            "fire_rate": 0.9667
+          },
+          "1000_NOR": {
+            "binary_acc": 0.45,
+            "error_auroc": 0.5286,
+            "fire_rate": 0.0333
+          },
+          "1001_XNOR": {
+            "binary_acc": 0.45,
+            "error_auroc": 0.5286,
+            "fire_rate": 0.0333
+          },
+          "1010_NOT_B": {
+            "binary_acc": 0.5833,
+            "error_auroc": 0.5,
+            "fire_rate": 1.0
+          },
+          "1011_A_OR_NOT_B": {
+            "binary_acc": 0.5833,
+            "error_auroc": 0.5,
+            "fire_rate": 1.0
+          },
+          "1100_NOT_A": {
+            "binary_acc": 0.45,
+            "error_auroc": 0.5286,
+            "fire_rate": 0.0333
+          },
+          "1101_NOT_A_OR_B": {
+            "binary_acc": 0.45,
+            "error_auroc": 0.5286,
+            "fire_rate": 0.0333
+          },
+          "1110_NAND": {
+            "binary_acc": 0.5833,
+            "error_auroc": 0.5,
+            "fire_rate": 1.0
+          },
+          "1111_TRUE": {
+            "binary_acc": 0.5833,
+            "error_auroc": 0.5,
+            "fire_rate": 1.0
+          }
+        },
+        "cal_selected_test_metrics": {
+          "binary_acc": 0.45,
+          "error_auroc": 0.5286,
+          "fire_rate": 0.0333
+        },
+        "cal_selected_winner": "1000_NOR"
+      }
+    },
+    "n_cal": 60,
+    "n_test": 60,
+    "n_total": 120,
+    "selective_trigger_ab_50pct": {
+      "random_trigger_null_25": {
+        "blended_error_auroc_mean": 0.6895,
+        "trigger_rate": 0.5
+      },
+      "tell_a_08b_bs_proximity": {
+        "blended_error_auroc": 0.94,
+        "trigger_rate": 0.5,
+        "triggered_slice_error_rate": 0.9667
+      },
+      "tell_b_margin_uncertainty": {
+        "blended_error_auroc": 0.84,
+        "trigger_rate": 0.5,
+        "triggered_slice_error_rate": 0.8
+      }
+    },
+    "shannon_mi_bits": {
+      "I_Y_3bit_mm_bits": 0.118497,
+      "I_Y_3bit_raw_bits": 0.142541,
+      "I_Y_v0_mm_bits": 0.100584,
+      "I_Y_v0_raw_bits": 0.106595,
+      "I_Y_v0_vm_mm_bits": 0.103091,
+      "I_Y_v0_vp_mm_bits": 0.116362,
+      "delta_mi_3bit_over_v0_mm_bits": 0.017913,
+      "perm_null_3bit_raw_p95": 0.061438
+    },
+    "truth_table_8states": {
+      "000_FFF": {
+        "frac": 0.0333,
+        "n": 4,
+        "n_real_true": 0,
+        "p_real_true": 0.0,
+        "wilson_95ci": [
+          0.0,
+          0.4899
+        ]
+      },
+      "001_FFT": {
+        "frac": 0.0,
+        "n": 0,
+        "n_real_true": 0,
+        "p_real_true": null,
+        "wilson_95ci": [
+          0.0,
+          1.0
+        ]
+      },
+      "010_FTF": {
+        "frac": 0.1417,
+        "n": 17,
+        "n_real_true": 1,
+        "p_real_true": 0.0588,
+        "wilson_95ci": [
+          0.0105,
+          0.2698
+        ]
+      },
+      "011_FTT": {
+        "frac": 0.0,
+        "n": 0,
+        "n_real_true": 0,
+        "p_real_true": null,
+        "wilson_95ci": [
+          0.0,
+          1.0
+        ]
+      },
+      "100_TFF": {
+        "frac": 0.025,
+        "n": 3,
+        "n_real_true": 0,
+        "p_real_true": 0.0,
+        "wilson_95ci": [
+          0.0,
+          0.5615
+        ]
+      },
+      "101_TFT": {
+        "frac": 0.0,
+        "n": 0,
+        "n_real_true": 0,
+        "p_real_true": null,
+        "wilson_95ci": [
+          0.0,
+          1.0
+        ]
+      },
+      "110_TTF": {
+        "frac": 0.7917,
+        "n": 95,
+        "n_real_true": 48,
+        "p_real_true": 0.5053,
+        "wilson_95ci": [
+          0.4065,
+          0.6036
+        ]
+      },
+      "111_TTT": {
+        "frac": 0.0083,
+        "n": 1,
+        "n_real_true": 1,
+        "p_real_true": 1.0,
+        "wilson_95ci": [
+          0.2065,
+          1.0
+        ]
+      }
+    }
+  },
+  "arm": "fold2_xor8_math_qwen4b",
+  "bs_centroid_n": 50,
+  "clean_centroid_n": 45,
+  "core_model_dir": "Qwen3.5-4B",
+  "domain": "math",
+  "s0_audit": {
+    "max_abs_logit_diff_vs_frozen_base": 0.0,
+    "x_mcq_acc": 0.7
+  },
+  "schema": "ferm_phase4_fold2_xor8_truthtable/v1",
+  "small_model_dir": "Qwen3.5-0.8B",
+  "train_stats": {
+    "last_loss": 0.4132,
+    "n_pairs": 90,
+    "total_steps": 180,
+    "wall_s": 178.65
+  },
+  "wall_s": 3539.84
+}
