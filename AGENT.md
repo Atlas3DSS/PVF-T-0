@@ -10,6 +10,7 @@ Audience: coding/research agents, automated verifiers, and external dashboards c
   - `cmm_curves[]`: Diminishing-return touch-probe curves (`k = 0..3` loops and `t = 0..2` Boolean probes); empty until Fold-2 JSONs land (never fabricated).
 - **Pre-committed gate ledger:** [`evidence/MICRO_SHANNON_LEDGER.json`](evidence/MICRO_SHANNON_LEDGER.json)
 - **Raw run evidence:** `evidence/*.json` (sanitized of local machine filesystem prefixes only; zero numerical alteration).
+- **Non-off-the-shelf weights, LoRAs & micro-aLoRAs:** [`Atlas3D/PVF-T-0`](https://huggingface.co/Atlas3D/PVF-T-0) · **Full HF Collection (custom adapters + pinned stock base models):** [https://huggingface.co/collections/Atlas3D/pvf-t-0-6b1da3be12c6bd26d1593d44](https://huggingface.co/collections/Atlas3D/pvf-t-0-6b1da3be12c6bd26d1593d44).
 - **Cryptographic integrity:**
 
 ```sh
@@ -32,4 +33,4 @@ All individual components build on or benchmark directly against published liter
 - **Weak/amateur hard-negative generation:** Sheng et al., *Regularized Contrastive Decoding* (EMNLP 2025); Wang et al., *CARE* (`arXiv:2512.19554`)
 - **Recurrent depth & fast/slow routing:** Geiping et al., *Huginn* (`arXiv:2502.05171`, 2025); Su et al., *Dualformer* (`arXiv:2410.09918`, 2024); Chen et al., *ReConcile* (2024); *T1* (`arXiv:2504.04718`, ICLR 2026); Deng et al., *iCoT-SI* (`arXiv:2405.14838`, 2024)
 
-*Last deterministic sync: `2026-12-12T19:41:53Z` · Back to [`README.md`](README.md) · Centaur protocol: [`CENTAUR.md`](CENTAUR.md)*
+*Last deterministic sync: `2026-12-12T19:43:46Z` · Back to [`README.md`](README.md) · Centaur protocol: [`CENTAUR.md`](CENTAUR.md)*

@@ -1,6 +1,6 @@
 # PVF-T-0 — Live Empirical Glass Tracker (`4B` Core)
 
-**Live Click-a-Dot Dashboard:** [https://atlas3dss.github.io/PVF-T-0/](https://atlas3dss.github.io/PVF-T-0/) · **Human+AI Method:** [`CENTAUR.md`](CENTAUR.md) · **Agent Contract & Verification:** [`AGENT.md`](AGENT.md)
+**Live Click-a-Dot Dashboard:** [https://atlas3dss.github.io/PVF-T-0/](https://atlas3dss.github.io/PVF-T-0/) · **HF Artifacts & LoRAs:** [`Atlas3D/PVF-T-0`](https://huggingface.co/Atlas3D/PVF-T-0) ([Collection](https://huggingface.co/collections/Atlas3D/pvf-t-0-6b1da3be12c6bd26d1593d44)) · **Human+AI Method:** [`CENTAUR.md`](CENTAUR.md) · **Agent Contract:** [`AGENT.md`](AGENT.md)
 
 ## What You Are Looking At (10-Second Summary)
 
@@ -8,7 +8,7 @@ Every chart in this repository fills **deterministically** from raw GPU measurem
 
 - **Question tested:** Can an off-the-shelf `4B` model (`Qwen3.5-4B` hybrid DeltaNet or `gemma-4-E4B-it` pure Transformer) extend its reasoning horizon and real-benchmark accuracy **without degrading general capability (`|Delta X_mcq| <= 5 pp`)** and without hiding test-time compute?
 - **How to read every row:** Hollow circle (`○`) = **Init** (frozen baseline or exact matched control). Solid dot (`●`) = **Land** (measured GPU result). **Green** = passed pre-committed falsification gate (`TRUE_MIRROR`). **Red** = failed gate (`FALSE_MIRROR`, exact foul logged). **Amber** = running on GPU right now.
-- **Current verified state (`2026-12-12T19:41:53Z`):** `6` landed tests (`3` green, `3` red), `9` in-flight on GPU.
+- **Current verified state (`2026-12-12T19:43:46Z`):** `6` landed tests (`3` green, `3` red), `9` in-flight on GPU.
 - **Click any dot** in the [interactive GitHub Pages dashboard](https://atlas3dss.github.io/PVF-T-0/) or the index table below to open its exact SHA-256-verified JSON evidence file.
 
 ---
