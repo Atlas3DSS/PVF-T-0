@@ -8,7 +8,7 @@ Every chart in this repository fills **deterministically** from raw GPU measurem
 
 - **Question tested:** Can an off-the-shelf `4B` model (`Qwen3.5-4B` hybrid DeltaNet or `gemma-4-E4B-it` pure Transformer) extend its reasoning horizon and real-benchmark accuracy **without degrading general capability (`|Delta X_mcq| <= 5 pp`)** and without hiding test-time compute?
 - **How to read every row:** Hollow circle (`○`) = **Init** (frozen baseline or exact matched control). Solid dot (`●`) = **Land** (measured GPU result). **Green** = passed pre-committed falsification gate (`TRUE_MIRROR`). **Red** = failed gate (`FALSE_MIRROR`, exact foul logged). **Amber** = running on GPU right now.
-- **Current verified state (`2026-12-12T22:16:51Z`):** `10` landed tests (`3` green, `7` red), `6` in-flight on GPU.
+- **Current verified state (`2026-12-12T22:59:46Z`):** `12` landed tests (`5` green, `7` red), `4` in-flight on GPU.
 - **Click any dot** in the [interactive GitHub Pages dashboard](https://atlas3dss.github.io/PVF-T-0/) or the index table below to open its exact SHA-256-verified JSON evidence file.
 - **Honest screening limits:** Fast Fold-1/Fold-2 screening uses compact slices (`X_mcq` `n = 60`, `1.67 pp/item`; synthetic depths `n = 12–16/depth`; `GSM8K`/`MMLU-Pro` `n = 200`; `MBPP` `n = 160`) and public benchmarks (`GSM8K`/`MBPP`) overlap with web pretraining. Any Fold-3 finalist requires larger held-out verification (`n >= 500`) plus unseen counterfactual flips (`G^-`) to rule out variance and pretraining recall.
 
@@ -32,8 +32,8 @@ Every chart in this repository fills **deterministically** from raw GPU measurem
 |---|---|---|---|---|---:|---:|---:|---|---|
 | [🟢 `C1_HH10_D16`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c1_hh_ctrl_10k_4b.json) | F1 | C1 · Zero-Init HH 10K vs Matched Ctrl (Parity d=16) | `Qwen3.5-4B` | OOD Parity d=16 | 56.2% | 100.0% | +43.8 pp | 70.0% → 58.3% | `7d099b7be2` |
 | [🔴 `C1_HH14_D32`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c1_hh_14k_lr25e3_4b.json) | F1 | C1b · Zero-Init HH 14K lr=2.5e-2 (Parity d=32) | `Qwen3.5-4B` | OOD Parity d=32 | 56.2% | 50.0% | -6.2 pp | 71.7% → 58.3% | `28caa7b26d` |
-| [🟡 `C2_EH3_4B`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json) | F1 | C2a · early_half aLoRA 3-Seed OOD MMLU-200 | `Qwen3.5-4B` | OOD MMLU-Pro AUROC | — | *in-flight* | — | — | *pending* |
-| [🟡 `C2_EH2_G4`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json) | F1 | C2b · early_half aLoRA 2-Seed OOD MMLU-200 | `gemma-4-E4B-it` | OOD MMLU-Pro AUROC | — | *in-flight* | — | — | *pending* |
+| [🟢 `C2_EH3_4B`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c2_earlyhalf_3seed_ood200_4b.json) | F1 | C2a · early_half aLoRA 3-Seed OOD MMLU-200 | `Qwen3.5-4B` | OOD MMLU-Pro AUROC | 42.0% | 66.3% | +24.3 pp | 70.0% → 70.0% | `b7ff5eebcf` |
+| [🟢 `C2_EH2_G4`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c2_earlyhalf_2seed_ood200_gemma4.json) | F1 | C2b · early_half aLoRA 2-Seed OOD MMLU-200 | `gemma-4-E4B-it` | OOD MMLU-Pro AUROC | 55.2% | 62.8% | +7.6 pp | 70.0% → 70.0% | `b2e49255b3` |
 | [🟡 `C3_PASS1_4B`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json) | F1 | C3 · Real GSM8K aLoRA -> Pass@1 (Qwen3.5-4B) | `Qwen3.5-4B` | GSM8K-200 Pass@1 | — | *in-flight* | — | — | *pending* |
 | [🟡 `C3_PASS1_G4`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json) | F1 | C3 · Real GSM8K aLoRA -> Pass@1 (gemma-4-E4B-it) | `gemma-4-E4B-it` | GSM8K-200 Pass@1 | — | *in-flight* | — | — | *pending* |
 | [🟢 `C4_4B_WH_MMLU`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c4_real_plumbing_qwen4b.json) | F1 | C4 · Water-Hammer lam=0.5 vs Hard-Ban (Qwen3.5-4B) | `Qwen3.5-4B` | MMLU-Pro-200 Noisy Acc | 44.0% | 49.5% | +5.5 pp | 0.0% → 0.0% | `c9bedf4be8` |

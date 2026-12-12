@@ -48,7 +48,7 @@
       "url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_xor8_math_qwen4b.json"
     }
   ],
-  "generated_utc": "2026-12-12T22:16:51Z",
+  "generated_utc": "2026-12-12T22:59:46Z",
   "horizon_512a_points": [
     {
       "id": "C1_HH10_PARITY",
@@ -138,44 +138,44 @@
       "x_mcq_land": 0.5833
     },
     {
-      "delta": null,
+      "delta": 0.243,
       "extra": {},
       "fold": 1,
       "fouls": [],
-      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json",
+      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c2_earlyhalf_3seed_ood200_4b.json",
       "id": "C2_EH3_4B",
-      "init_val": null,
-      "json_relpath": null,
+      "init_val": 0.4201,
+      "json_relpath": "evidence/phase4_ac4b_c2_earlyhalf_3seed_ood200_4b.json",
       "label": "C2a \u00b7 early_half aLoRA 3-Seed OOD MMLU-200",
-      "land_val": null,
+      "land_val": 0.6631,
       "metric": "OOD MMLU-Pro AUROC",
       "model": "Qwen3.5-4B",
       "regime": "Regime 2 (aLoRA Critic)",
-      "sha256": null,
-      "status": "IN_FLIGHT",
-      "verdict": "PENDING",
-      "x_mcq_init": null,
-      "x_mcq_land": null
+      "sha256": "b7ff5eebcf13e1938642d4193056d73c0c38c1950dca310875ce124f8cd47b56",
+      "status": "LANDED",
+      "verdict": "TRUE_MIRROR",
+      "x_mcq_init": 0.7,
+      "x_mcq_land": 0.7
     },
     {
-      "delta": null,
+      "delta": 0.076,
       "extra": {},
       "fold": 1,
       "fouls": [],
-      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json",
+      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c2_earlyhalf_2seed_ood200_gemma4.json",
       "id": "C2_EH2_G4",
-      "init_val": null,
-      "json_relpath": null,
+      "init_val": 0.5516,
+      "json_relpath": "evidence/phase4_ac4b_c2_earlyhalf_2seed_ood200_gemma4.json",
       "label": "C2b \u00b7 early_half aLoRA 2-Seed OOD MMLU-200",
-      "land_val": null,
+      "land_val": 0.6276,
       "metric": "OOD MMLU-Pro AUROC",
       "model": "gemma-4-E4B-it",
       "regime": "Regime 2 (aLoRA Critic)",
-      "sha256": null,
-      "status": "IN_FLIGHT",
-      "verdict": "PENDING",
-      "x_mcq_init": null,
-      "x_mcq_land": null
+      "sha256": "b2e49255b32d9c5c1c495329a180d105d5f11a52f29423f70eb78239c4e3e60f",
+      "status": "LANDED",
+      "verdict": "TRUE_MIRROR",
+      "x_mcq_init": 0.7,
+      "x_mcq_land": 0.7
     },
     {
       "delta": null,
