@@ -1,0 +1,93 @@
+{
+  "arm": "zeroinit_hh_10k_lr15e3_4b",
+  "eval_clamped_beta1_causal_break": {
+    "families": {
+      "register_machine": {
+        "by_depth": {
+          "12": 0.0,
+          "2": 0.8333,
+          "4": 0.4167,
+          "6": 0.1667,
+          "8": 0.0833
+        },
+        "overall": 0.3
+      },
+      "signed_accumulator": {
+        "by_depth": {
+          "12": 0.0,
+          "2": 0.9167,
+          "4": 0.6667,
+          "6": 0.25,
+          "8": 0.0833
+        },
+        "overall": 0.3833
+      }
+    },
+    "parity": {
+      "by_depth": {
+        "16": 0.75,
+        "32": 0.5625,
+        "4": 1.0,
+        "8": 1.0
+      },
+      "n": 64,
+      "overall_acc": 0.8281
+    },
+    "spectral": {
+      "beta_gt1_frac": 0.0,
+      "beta_max": 1.0,
+      "beta_mean": 0.42798,
+      "clamp_le_1": true
+    },
+    "x_mcq": 0.5833
+  },
+  "eval_live_beta2": {
+    "families": {
+      "register_machine": {
+        "by_depth": {
+          "12": 0.0,
+          "2": 0.8333,
+          "4": 0.4167,
+          "6": 0.1667,
+          "8": 0.0833
+        },
+        "overall": 0.3
+      },
+      "signed_accumulator": {
+        "by_depth": {
+          "12": 0.0,
+          "2": 1.0,
+          "4": 0.6667,
+          "6": 0.25,
+          "8": 0.0833
+        },
+        "overall": 0.4
+      }
+    },
+    "parity": {
+      "by_depth": {
+        "16": 1.0,
+        "32": 0.5625,
+        "4": 1.0,
+        "8": 1.0
+      },
+      "n": 64,
+      "overall_acc": 0.8906
+    },
+    "spectral": {
+      "beta_gt1_frac": 0.020688,
+      "beta_max": 1.83594,
+      "beta_mean": 0.43077,
+      "clamp_le_1": false
+    },
+    "x_mcq": 0.5833
+  },
+  "first_100_ce": 0.93641,
+  "last_100_ce": 1e-05,
+  "lora_modules_replaced": 248,
+  "model_dir": "Qwen3.5-4B",
+  "param_mode": "fast_add",
+  "schema": "ferm_phase4_active_householder_probe/v1",
+  "train_steps": 10000,
+  "wall_s": 10488.15
+}

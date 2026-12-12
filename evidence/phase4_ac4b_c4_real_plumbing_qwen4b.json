@@ -1,0 +1,271 @@
+{
+  "arm": "ac4b_c4_real_plumbing_qwen4b",
+  "delta_x_mcq_by_construction": 0.0,
+  "eval_gsm8k_200": {
+    "base_nocot_acc": 0.065,
+    "n": 200,
+    "ptrap_vs_dirty_retry": {
+      "dirty_incontext_recovery": 0.18,
+      "n_wrong_tested": 100,
+      "ptrap_clean_rollback_recovery": 0.16,
+      "ptrap_delta_pp": -2.0
+    },
+    "water_hammer_soft_damping_nocot": {
+      "noisy_low_maxp_50pct": {
+        "lam_0.0": {
+          "acc": 0.065,
+          "net_flip": 0,
+          "r_to_w": 0,
+          "w_to_r": 0
+        },
+        "lam_0.5": {
+          "acc": 0.065,
+          "net_flip": 0,
+          "r_to_w": 5,
+          "w_to_r": 5
+        },
+        "lam_1.0": {
+          "acc": 0.06,
+          "net_flip": -1,
+          "r_to_w": 8,
+          "w_to_r": 7
+        },
+        "lam_2.0": {
+          "acc": 0.06,
+          "net_flip": -1,
+          "r_to_w": 8,
+          "w_to_r": 7
+        },
+        "lam_4.0": {
+          "acc": 0.06,
+          "net_flip": -1,
+          "r_to_w": 8,
+          "w_to_r": 7
+        },
+        "lam_inf": {
+          "acc": 0.06,
+          "net_flip": -1,
+          "r_to_w": 8,
+          "w_to_r": 7
+        }
+      },
+      "oracle_1bit_wrong_only": {
+        "lam_0.0": {
+          "acc": 0.065,
+          "net_flip": 0,
+          "r_to_w": 0,
+          "w_to_r": 0
+        },
+        "lam_0.5": {
+          "acc": 0.095,
+          "net_flip": 6,
+          "r_to_w": 0,
+          "w_to_r": 6
+        },
+        "lam_1.0": {
+          "acc": 0.11,
+          "net_flip": 9,
+          "r_to_w": 0,
+          "w_to_r": 9
+        },
+        "lam_2.0": {
+          "acc": 0.12,
+          "net_flip": 11,
+          "r_to_w": 0,
+          "w_to_r": 11
+        },
+        "lam_4.0": {
+          "acc": 0.12,
+          "net_flip": 11,
+          "r_to_w": 0,
+          "w_to_r": 11
+        },
+        "lam_inf": {
+          "acc": 0.12,
+          "net_flip": 11,
+          "r_to_w": 0,
+          "w_to_r": 11
+        }
+      },
+      "random_null_50pct": {
+        "lam_0.0": {
+          "acc": 0.065,
+          "net_flip": 0,
+          "r_to_w": 0,
+          "w_to_r": 0
+        },
+        "lam_0.5": {
+          "acc": 0.085,
+          "net_flip": 4,
+          "r_to_w": 1,
+          "w_to_r": 5
+        },
+        "lam_1.0": {
+          "acc": 0.085,
+          "net_flip": 4,
+          "r_to_w": 3,
+          "w_to_r": 7
+        },
+        "lam_2.0": {
+          "acc": 0.08,
+          "net_flip": 3,
+          "r_to_w": 5,
+          "w_to_r": 8
+        },
+        "lam_4.0": {
+          "acc": 0.08,
+          "net_flip": 3,
+          "r_to_w": 5,
+          "w_to_r": 8
+        },
+        "lam_inf": {
+          "acc": 0.08,
+          "net_flip": 3,
+          "r_to_w": 5,
+          "w_to_r": 8
+        }
+      }
+    }
+  },
+  "mbpp_160_exec": {
+    "base_pass1": 0.6062,
+    "dirty_incontext_recovery": 0.0794,
+    "dirty_total_pass1": 0.6375,
+    "n": 160,
+    "n_failed_tested": 63,
+    "ptrap_clean_rollback_recovery": 0.0476,
+    "ptrap_delta_pp": -3.17,
+    "ptrap_total_pass1": 0.625
+  },
+  "mmlu_pro_200": {
+    "base_acc": 0.48,
+    "n": 200,
+    "ptrap_vs_dirty_retry": {
+      "dirty_incontext_recovery": 0.1,
+      "n_wrong_tested": 100,
+      "ptrap_clean_rollback_recovery": 0.26,
+      "ptrap_delta_pp": 16.0
+    },
+    "water_hammer_soft_damping": {
+      "noisy_low_maxp_50pct": {
+        "lam_0.0": {
+          "acc": 0.48,
+          "net_flip": 0,
+          "r_to_w": 0,
+          "w_to_r": 0
+        },
+        "lam_0.5": {
+          "acc": 0.495,
+          "net_flip": 3,
+          "r_to_w": 9,
+          "w_to_r": 12
+        },
+        "lam_1.0": {
+          "acc": 0.445,
+          "net_flip": -7,
+          "r_to_w": 23,
+          "w_to_r": 16
+        },
+        "lam_2.0": {
+          "acc": 0.44,
+          "net_flip": -8,
+          "r_to_w": 25,
+          "w_to_r": 17
+        },
+        "lam_4.0": {
+          "acc": 0.44,
+          "net_flip": -8,
+          "r_to_w": 25,
+          "w_to_r": 17
+        },
+        "lam_inf": {
+          "acc": 0.44,
+          "net_flip": -8,
+          "r_to_w": 25,
+          "w_to_r": 17
+        }
+      },
+      "oracle_1bit_wrong_only": {
+        "lam_0.0": {
+          "acc": 0.48,
+          "net_flip": 0,
+          "r_to_w": 0,
+          "w_to_r": 0
+        },
+        "lam_0.5": {
+          "acc": 0.54,
+          "net_flip": 12,
+          "r_to_w": 0,
+          "w_to_r": 12
+        },
+        "lam_1.0": {
+          "acc": 0.56,
+          "net_flip": 16,
+          "r_to_w": 0,
+          "w_to_r": 16
+        },
+        "lam_2.0": {
+          "acc": 0.595,
+          "net_flip": 23,
+          "r_to_w": 0,
+          "w_to_r": 23
+        },
+        "lam_4.0": {
+          "acc": 0.615,
+          "net_flip": 27,
+          "r_to_w": 0,
+          "w_to_r": 27
+        },
+        "lam_inf": {
+          "acc": 0.615,
+          "net_flip": 27,
+          "r_to_w": 0,
+          "w_to_r": 27
+        }
+      },
+      "random_null_50pct": {
+        "lam_0.0": {
+          "acc": 0.48,
+          "net_flip": 0,
+          "r_to_w": 0,
+          "w_to_r": 0
+        },
+        "lam_0.5": {
+          "acc": 0.48,
+          "net_flip": 0,
+          "r_to_w": 6,
+          "w_to_r": 6
+        },
+        "lam_1.0": {
+          "acc": 0.445,
+          "net_flip": -7,
+          "r_to_w": 14,
+          "w_to_r": 7
+        },
+        "lam_2.0": {
+          "acc": 0.385,
+          "net_flip": -19,
+          "r_to_w": 27,
+          "w_to_r": 8
+        },
+        "lam_4.0": {
+          "acc": 0.325,
+          "net_flip": -31,
+          "r_to_w": 41,
+          "w_to_r": 10
+        },
+        "lam_inf": {
+          "acc": 0.285,
+          "net_flip": -39,
+          "r_to_w": 49,
+          "w_to_r": 10
+        }
+      }
+    }
+  },
+  "model_dir": "Qwen3.5-4B",
+  "schema": "ferm_phase4_4b_assume_crap_c4_real_plumbing/v1",
+  "torch_device_name": "Tesla V100-PCIE-32GB",
+  "wall_s": 4930.42,
+  "zero_weight_updates": true
+}

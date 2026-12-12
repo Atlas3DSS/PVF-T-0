@@ -1,0 +1,48 @@
+{
+  "arm": "ac4b_c1_hh_ctrl_10k_4b",
+  "eval_clamped_beta1_causal_break": null,
+  "eval_live_beta2": {
+    "families": {
+      "register_machine": {
+        "by_depth": {
+          "12": 0.0,
+          "2": 0.9167,
+          "4": 0.5,
+          "6": 0.25,
+          "8": 0.0833
+        },
+        "overall": 0.35
+      },
+      "signed_accumulator": {
+        "by_depth": {
+          "12": 0.0,
+          "2": 0.9167,
+          "4": 0.4167,
+          "6": 0.0833,
+          "8": 0.0833
+        },
+        "overall": 0.3
+      }
+    },
+    "parity": {
+      "by_depth": {
+        "16": 0.5625,
+        "32": 0.5625,
+        "4": 0.5625,
+        "8": 0.75
+      },
+      "n": 64,
+      "overall_acc": 0.6094
+    },
+    "spectral": null,
+    "x_mcq": 0.7
+  },
+  "first_100_ce": 0.86213,
+  "last_100_ce": 4e-05,
+  "lora_modules_replaced": 248,
+  "model_dir": "Qwen3.5-4B",
+  "param_mode": "control_no_hh",
+  "schema": "ferm_phase4_active_householder_probe/v1",
+  "train_steps": 10000,
+  "wall_s": 5583.35
+}

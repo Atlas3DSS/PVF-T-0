@@ -1,0 +1,50 @@
+# PVF-T-0 — Live Empirical Glass Tracker (`4B` Core)
+
+**Live Click-a-Dot Dashboard:** [https://atlas3dss.github.io/PVF-T-0/](https://atlas3dss.github.io/PVF-T-0/) · **Human+AI Method:** [`CENTAUR.md`](CENTAUR.md) · **Agent Contract & Verification:** [`AGENT.md`](AGENT.md)
+
+## What You Are Looking At (10-Second Summary)
+
+Every chart in this repository fills **deterministically** from raw GPU measurement JSONs as runs finish — wins and failures alike, with zero hand-edited numbers.
+
+- **Question tested:** Can an off-the-shelf `4B` model (`Qwen3.5-4B` hybrid DeltaNet or `gemma-4-E4B-it` pure Transformer) extend its reasoning horizon and real-benchmark accuracy **without degrading general capability (`|Delta X_mcq| <= 5 pp`)** and without hiding test-time compute?
+- **How to read every row:** Hollow circle (`○`) = **Init** (frozen baseline or exact matched control). Solid dot (`●`) = **Land** (measured GPU result). **Green** = passed pre-committed falsification gate (`TRUE_MIRROR`). **Red** = failed gate (`FALSE_MIRROR`, exact foul logged). **Amber** = running on GPU right now.
+- **Current verified state (`2026-12-12T19:41:53Z`):** `6` landed tests (`3` green, `3` red), `9` in-flight on GPU.
+- **Click any dot** in the [interactive GitHub Pages dashboard](https://atlas3dss.github.io/PVF-T-0/) or the index table below to open its exact SHA-256-verified JSON evidence file.
+
+---
+
+## 1. Init &#x2192; Land Across Active Tests (`Fold 1` & `Fold 2`)
+
+![Init vs Land Dumbbell](init_vs_land.svg)
+
+## 2. Strict `0`-CoT Horizon Multiplier (`Regime 1` Pure Neural vs `8.75x` Target)
+
+![Figure 5.1.2.A Horizon](nocot_horizon_512a.svg)
+
+## 3. Diminishing-Return Knee Curves (Marginal Gain per Extra Pass)
+
+![CMM Touch-Probe Knee Curves](cmm_knee_curves.svg)
+
+## 4. Clickable Dot Index (Click Any Dot &#x2192; Raw Evidence JSON)
+
+| Dot | Fold | Test | Model | Metric | Init | Land | Delta | `X_mcq` (`Init -> Land`) | SHA-256 |
+|---|---|---|---|---|---:|---:|---:|---|---|
+| [🟢 `C1_HH10_D16`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c1_hh_ctrl_10k_4b.json) | F1 | C1 · Zero-Init HH 10K vs Matched Ctrl (Parity d=16) | `Qwen3.5-4B` | OOD Parity d=16 | 56.2% | 100.0% | +43.8 pp | 70.0% → 58.3% | `7d099b7be2` |
+| [🟡 `C1_HH14_D32`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json) | F1 | C1b · Zero-Init HH 14K lr=2.5e-2 (Parity d=32) | `Qwen3.5-4B` | OOD Parity d=32 | 56.2% | *in-flight* | — | — | *pending* |
+| [🟡 `C2_EH3_4B`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json) | F1 | C2a · early_half aLoRA 3-Seed OOD MMLU-200 | `Qwen3.5-4B` | OOD MMLU-Pro AUROC | — | *in-flight* | — | — | *pending* |
+| [🟡 `C2_EH2_G4`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json) | F1 | C2b · early_half aLoRA 2-Seed OOD MMLU-200 | `gemma-4-E4B-it` | OOD MMLU-Pro AUROC | — | *in-flight* | — | — | *pending* |
+| [🟡 `C3_PASS1_4B`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json) | F1 | C3 · Real GSM8K aLoRA -> Pass@1 (Qwen3.5-4B) | `Qwen3.5-4B` | GSM8K-200 Pass@1 | — | *in-flight* | — | — | *pending* |
+| [🟡 `C3_PASS1_G4`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json) | F1 | C3 · Real GSM8K aLoRA -> Pass@1 (gemma-4-E4B-it) | `gemma-4-E4B-it` | GSM8K-200 Pass@1 | — | *in-flight* | — | — | *pending* |
+| [🟢 `C4_4B_WH_MMLU`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c4_real_plumbing_qwen4b.json) | F1 | C4 · Water-Hammer lam=0.5 vs Hard-Ban (Qwen3.5-4B) | `Qwen3.5-4B` | MMLU-Pro-200 Noisy Acc | 44.0% | 49.5% | +5.5 pp | 0.0% → 0.0% | `c9bedf4be8` |
+| [🟢 `C4_4B_PTRAP_MMLU`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c4_real_plumbing_qwen4b.json) | F1 | C4 · P-Trap Clean Rollback vs Dirty Retry (MMLU, Qwen3.5-4B) | `Qwen3.5-4B` | MMLU-Pro Recovery | 10.0% | 26.0% | +16.0 pp | 0.0% → 0.0% | `c9bedf4be8` |
+| [🔴 `C4_4B_PTRAP_MBPP`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c4_real_plumbing_qwen4b.json) | F1 | C4 · P-Trap Clean Rollback vs Dirty Debug (MBPP, Qwen3.5-4B) | `Qwen3.5-4B` | MBPP-160 Pass@1 | 63.7% | 62.5% | -1.2 pp | 0.0% → 0.0% | `c9bedf4be8` |
+| [🟡 `C4_G4_PLUMB`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json) | F1 | C4 · Real Plumbing MMLU/GSM8K/MBPP (gemma-4-E4B-it) | `gemma-4-E4B-it` | Recovery | — | *in-flight* | — | — | *pending* |
+| [🔴 `C5_GSM_4B`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c5_icot_replay_qwen4b.json) | F1 | C5 · iCoT-SI Real GSM8K Strict 0-CoT (Qwen3.5-4B) [FT-23 X-Leak] | `Qwen3.5-4B` | GSM8K-200 0-CoT Acc | 5.5% | 21.5% | +16.0 pp | 66.7% → 93.3% | `3456e6605c` |
+| [🔴 `C5_GSM_G4`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c5_icot_replay_gemma4.json) | F1 | C5 · iCoT-SI Real GSM8K Strict 0-CoT (gemma-4-E4B-it) [FT-23 X-Leak] | `gemma-4-E4B-it` | GSM8K-200 0-CoT Acc | 17.0% | 21.0% | +4.0 pp | 70.0% → 93.3% | `db51b419d3` |
+| [🟡 `F2_2X2_4B`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json) | F2 | F2 · Within-Host 2x2 + WW + 16-Gate Bool + CMM Knee (#4842) | `Qwen3.5-4B` | Math/Sci Acc | — | *in-flight* | — | 0.0% → 0.0% | *pending* |
+| [🟡 `F2_LOOP_M2A_4B`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json) | F2 | F2 · Mode-2 Silent early_half Loop K<=3 Leak-Free (#4843) | `Qwen3.5-4B` | Silent State Y_all | — | *in-flight* | — | — | *pending* |
+| [🟡 `F2_XOR8_MATH_4B`](https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json) | F2 | F2 · 8-State (v0,v+,v-) + 16-Gate Bool + CMM Knee (#4844) | `Qwen3.5-4B` | Error AUROC | — | *in-flight* | — | 0.0% → 0.0% | *pending* |
+
+---
+
+**Verify every file locally:** `sha256sum -c SHA256SUMS.txt` · **Interactive site:** https://atlas3dss.github.io/PVF-T-0/

@@ -1,0 +1,35 @@
+# AGENT.md — Machine Contract, Invariants & Reproduction (`PVF-T-0`)
+
+Audience: coding/research agents, automated verifiers, and external dashboards consuming this repository.
+
+## 1. Deterministic Data Contract
+
+- **Canonical point index:** [`live_points.json`](live_points.json) (`schema: atlas_phase4_live_dashboard/v1`)
+  - `points[]`: list of `{"id", "fold", "label", "model", "regime", "metric", "init_val", "land_val", "delta", "x_mcq_init", "x_mcq_land", "status", "verdict", "fouls", "json_relpath", "github_blob_url", "sha256", "extra"}`
+  - `horizon_512a_points[]`: Regime 1 pure-neural `0`-CoT multipliers vs `8.75x` target.
+  - `cmm_curves[]`: Diminishing-return touch-probe curves (`k = 0..3` loops and `t = 0..2` Boolean probes); empty until Fold-2 JSONs land (never fabricated).
+- **Pre-committed gate ledger:** [`evidence/MICRO_SHANNON_LEDGER.json`](evidence/MICRO_SHANNON_LEDGER.json)
+- **Raw run evidence:** `evidence/*.json` (sanitized of local machine filesystem prefixes only; zero numerical alteration).
+- **Cryptographic integrity:**
+
+```sh
+sha256sum -c SHA256SUMS.txt
+```
+
+## 2. Hard Invariants Checked Automatically
+
+1. **Zero invented data:** Every `LANDED` dot must resolve to an existing file in `evidence/` whose SHA-256 matches `live_points.json` and `SHA256SUMS.txt`. In-flight runs are explicitly marked `status = "IN_FLIGHT"`, `verdict = "PENDING"`, `land_val = null`.
+2. **Two-sided capability lock (`|Delta X_mcq| <= 0.05`):** Catches both catastrophic forgetting (`X_mcq` drop) and replay contamination (`X_mcq` inflation).
+3. **Bit-exact `k = 0` / `s = 0` toggle:** Adapter/loop interventions must prove `max_abs_logit_diff_vs_frozen_base == 0.0` when disabled.
+4. **Sterility lock:** Export fails closed if any local host path, private user ID, or credential token pattern appears in any emitted JSON, SVG, HTML, or Markdown file.
+
+## 3. Upstream Peer Credits
+
+All individual components build on or benchmark directly against published literature:
+- **No-CoT time-horizon scaling:** Gould et al., *Think Fast* (`arXiv:2606.07157`, 2026)
+- **Negative-eigenvalue / Householder linear RNNs:** Grazzi et al. (`arXiv:2411.12537`, 2024); Siems et al., *DeltaProduct* (`arXiv:2502.10297`, 2025)
+- **KV-native & activated LoRA critics:** Kuang et al., *KV-PRM* (`arXiv:2607.09153`, 2026); IBM *aLoRA* (`arXiv:2504.12397`, 2025); Jeon et al., *LRAgent* (ICML 2026)
+- **Weak/amateur hard-negative generation:** Sheng et al., *Regularized Contrastive Decoding* (EMNLP 2025); Wang et al., *CARE* (`arXiv:2512.19554`)
+- **Recurrent depth & fast/slow routing:** Geiping et al., *Huginn* (`arXiv:2502.05171`, 2025); Su et al., *Dualformer* (`arXiv:2410.09918`, 2024); Chen et al., *ReConcile* (2024); *T1* (`arXiv:2504.04718`, ICLR 2026); Deng et al., *iCoT-SI* (`arXiv:2405.14838`, 2024)
+
+*Last deterministic sync: `2026-12-12T19:41:53Z` · Back to [`README.md`](README.md) · Centaur protocol: [`CENTAUR.md`](CENTAUR.md)*

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="920" height="260" viewBox="0 0 920 260" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="920" height="260" fill="#ffffff"/>
+<text x="20" y="28" font-size="16" font-weight="700" fill="#1f2328">CMM Touch-Probe Marginal-Gain / Diminishing-Return Knee Curves (Fold 2 Live)</text>
+<rect x="20" y="50" width="880" height="185" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-dasharray="6,4"/>
+<text x="460" y="135" font-size="14" font-weight="600" fill="#57606a" text-anchor="middle">Awaiting Fold-2 Glass (#4842 Within-Host 2x2 k=0..3 &amp; #4844 XOR-8 t=0..2 In-Flight)</text>
+<text x="460" y="160" font-size="12" fill="#656d76" text-anchor="middle">Zero fake curves rendered. Auto-populates deterministically the moment Fold-2 JSONs land.</text>
+</svg>

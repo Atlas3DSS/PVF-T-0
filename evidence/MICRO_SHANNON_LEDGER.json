@@ -1,0 +1,183 @@
+{
+  "candidates": {
+    "C1_4B_ZEROINIT_HH": {
+      "false_mirror_pvf": "Matched 10K control_no_hh already ties/beats 10K HH on d=16/32 AND 14K lr_hh=2.5e-2 fails to break d=32 (< 75%) or collapses X_mcq < 50% -> +1 fail tick on 4B.",
+      "fold": 1,
+      "fold_1_glass_gate": {
+        "bit_verdict": 1,
+        "fouls_logged": [
+          "X_mcq drift > 5pp (0.5833 vs vanilla 0.7167)"
+        ],
+        "metrics": {
+          "ctrl10_d16": 0.5625,
+          "ctrl10_d32": 0.5625,
+          "ctrl10_x_mcq": 0.7,
+          "hh10_clamp_d16_drop": 0.25,
+          "hh10_vs_ctrl10_d16_delta": 0.4375,
+          "hh10_vs_ctrl10_d32_delta": 0.0,
+          "hh10_x_mcq": 0.5833,
+          "hh14": null
+        },
+        "mirror_hit": "TRUE_MIRROR",
+        "status": "EVALUATED"
+      },
+      "prior_p_not_crap": 0.5,
+      "prior_shannon_bits": 1.0,
+      "true_mirror_pvf": "On Qwen3.5-4B, 10K or 14K zero-init Householder beats exact matched 10K control_no_hh by >= +15 pp on OOD parity (d=16 or d=32), breaks >= 15 pp under inference beta<=1 clamp, and holds X_mcq >= 55% (logging X_mcq drift > 5pp as explicit Fold-2 foul)."
+    },
+    "C2_4B_EARLYHALF_ALORA": {
+      "false_mirror_pvf": "Any seed breaks s=0.0 bit-exactness, early_half collapses on pure-Transformer gemma-4 (< 90% ID or loses to late_half), or 3-seed OOD MMLU-Pro drops to chance -> +1 fail tick.",
+      "fold": 1,
+      "fold_1_glass_gate": {
+        "files_present": {
+          "g4_eh2": false,
+          "g4_late": false,
+          "q4_eh3": false
+        },
+        "status": "PENDING_GLASS"
+      },
+      "prior_p_not_crap": 0.5,
+      "prior_shannon_bits": 1.0,
+      "true_mirror_pvf": "s=0.0 max_abs_logit_diff == 0.0 across all 5 seeds (3x Qwen3.5-4B + 2x gemma-4-E4B-it), ID s=+0.50 verdict >= 95% (std <= 3%) on 4B and >= 90% on gemma-4 (beating/matching late_half), AND real OOD MMLU-Pro-200 AUROC beats frozen base by >= +0.10 (4B) and >= +0.05 (gemma-4)."
+    },
+    "C3_4B_REAL_ALORA_PASS1": {
+      "false_mirror_pvf": "Overfits train_gsm8k_clean (eval AUROC <= seq_mean_logp) OR aLoRA-gated P-Trap Pass@1 ties/loses to matched-k random-trigger null -> +1 fail tick.",
+      "fold": 1,
+      "fold_1_glass_gate": {
+        "files_present": {
+          "g4": false,
+          "q4": false
+        },
+        "status": "PENDING_GLASS"
+      },
+      "prior_p_not_crap": 0.5,
+      "prior_shannon_bits": 1.0,
+      "true_mirror_pvf": "Disjoint real GSM8K-train early_half aLoRA keeps s=0.0 diff == 0.0, beats seq_mean_logp AUROC on held-out eval_gsm8k_200, AND converts detection into real end-to-end Pass@1 >= base + 2.0 pp AND >= matched-k random-trigger null + 1.5 pp."
+    },
+    "C4_4B_REAL_PLUMBING": {
+      "false_mirror_pvf": "Hard ban ties/beats soft damping on real tasks OR dirty in-context retry beats clean P-Trap rollback across real multi-token benchmarks -> +1 fail tick.",
+      "fold": 1,
+      "fold_1_glass_gate": {
+        "files_present": {
+          "g4": false,
+          "q4": true
+        },
+        "status": "PENDING_GLASS"
+      },
+      "prior_p_not_crap": 0.5,
+      "prior_shannon_bits": 1.0,
+      "true_mirror_pvf": "With 0 weight updates on real MMLU-Pro-200, GSM8K-200, and MBPP-160 exec: finite Water-Hammer soft damping beats hard ban (lam_inf) under real noisy low_maxp_50pct triggers, AND P-Trap clean KV rollback beats dirty in-context retry on >= 2/3 real domains."
+    },
+    "C5_4B_ICOT_REPLAY_NOCOT": {
+      "false_mirror_pvf": "|Delta X_mcq| > 0.05 (forgetting returns) OR Panel 1 stalls <= d=12 AND Panel 2 real GSM8K strict No-CoT lifts < +5.0 pp -> +1 fail tick.",
+      "fold": 1,
+      "fold_1_glass_gate": {
+        "bit_verdict": 0,
+        "fouls_logged": [
+          "qwen4b: |dX| exceeded 5pp (p1=0.3333, p2=0.2666)",
+          "gemma4: |dX| exceeded 5pp (p1=0.3000, p2=0.2333)"
+        ],
+        "metrics": {
+          "gemma4": {
+            "p1_d50s": {
+              "mod97": 2.5,
+              "parity": 24.0,
+              "register_machine": 6.67,
+              "s5_perm": 6.29,
+              "signed_acc": 4.0
+            },
+            "p1_x_delta": 0.3,
+            "p2_gsm_base": 0.17,
+            "p2_gsm_lift": 0.04,
+            "p2_gsm_trained": 0.21,
+            "p2_x_delta": 0.2333,
+            "passed": false
+          },
+          "qwen4b": {
+            "p1_d50s": {
+              "mod97": 2.8,
+              "parity": 24.0,
+              "register_machine": 8.0,
+              "s5_perm": 7.2,
+              "signed_acc": 3.71
+            },
+            "p1_x_delta": 0.3333,
+            "p2_gsm_base": 0.055,
+            "p2_gsm_lift": 0.16,
+            "p2_gsm_trained": 0.215,
+            "p2_x_delta": 0.2666,
+            "passed": false
+          }
+        },
+        "mirror_hit": "FALSE_MIRROR",
+        "status": "EVALUATED"
+      },
+      "prior_p_not_crap": 0.5,
+      "prior_shannon_bits": 1.0,
+      "true_mirror_pvf": "Clean <|im_end|>/<end_of_turn> stop tokens + grad_accum=8 + 10% X_mcq replay keeps |Delta X_mcq| <= 0.05 on BOTH panels AND either pushes Panel 1 non-parity d_50 >= 14 on >= 2 families OR lifts Panel 2 real eval_gsm8k_200 strict No-CoT >= +5.0 pp over vanilla 4B."
+    },
+    "F2_08B_BS_YARDSTICK": {
+      "false_mirror_pvf": "arm_08b_bs_neg ties/loses to synthetic arm_toy_neg on Tier-2 (4B own held-out errors) OR 0.8B emits < 50% fluent valid format -> park 0.8B BS factory with +1 fail tick.",
+      "fold": 2,
+      "fold_2_glass_gate": {
+        "files_present": 0,
+        "status": "STAGED_AWAITING_FOLD1"
+      },
+      "prior_p_not_crap": 0.5,
+      "prior_shannon_bits": 1.0,
+      "true_mirror_pvf": "0.8B generates >= 60% syntactically-valid fluent wrong traces (zero word salad); 4B early_half aLoRA trained on cheap 0.8B BS negatives (arm_08b_bs_neg) keeps s=0 diff == 0.0, clears >= 0.85 AUROC on Tier-1 (0.8B yardstick), AND strictly beats arm_toy_neg by >= +0.05 AUROC on Tier-2 (4B own held-out errors) across >= 2/3 domains (math, code, science)."
+    },
+    "F2_COT_NOCOT_2X2": {
+      "false_mirror_pvf": "NoCoT errors are strictly a subset of CoT errors (RW == 0) OR rho(NoCoT, CoT1) >= rho(CoT1, CoT2) OR neither 2x2 P-Trap tie-breaker nor bounded k<=3 disagreement-summary loop beats pure CoT_1; specifically for the 3rd-pass disagreement summarizer (t=0.k): if acc_2x2_disagreement_summary_loop_k3 <= acc_2x2_raw_diff_loop_k3, log compaction-drift foul -> +1 fail tick.",
+      "fold": 2,
+      "fold_2_glass_gate": {
+        "files_present": 0,
+        "status": "STAGED_AWAITING_FOLD1"
+      },
+      "prior_p_not_crap": 0.5,
+      "prior_shannon_bits": 1.0,
+      "true_mirror_pvf": "On the exact same frozen 4B host (0 weight updates): rho_error(NoCoT, CoT1) < rho_error(CoT1, CoT2) by >= 0.10 (proving distinct ridge/basin geometry), non-zero NoCoT-rescues-CoT cell (RW > 0), AND either 2x2 disagreement P-Trap tie-breaker beats pure CoT_1 by >= +2.0 pp OR bounded k<=3 3rd-pass disagreement-summary loop (t=0.k) beats BOTH raw_diff_loop_k3 (proving summary compression beats compaction drift) AND SC@3."
+    },
+    "F2_LOOPING_COLLAR_M12": {
+      "false_mirror_pvf": "Mode 1 ties/loses to dirty_multithink or base_k1; Mode 2 K=3 ties K=1 loop-zeroed break (< +5 pp) or Arm B mirror-merge collapses vs Arm A -> +1 fail tick.",
+      "fold": 2,
+      "fold_2_glass_gate": {
+        "files_present": 0,
+        "status": "STAGED_AWAITING_FOLD1"
+      },
+      "prior_p_not_crap": 0.5,
+      "prior_shannon_bits": 1.0,
+      "true_mirror_pvf": "Mode 1 (Visible P-Trap Loop K<=3): beats base_k1 by >= +3 pp AND beats dirty_multithink without rewind on eval_gsm8k_200. Mode 2 (Silent 0-CoT early_half loop K<=3, frozen upper half): bit-exact K=1/s=0 diff == 0.0, |Delta X_mcq| <= 0.05, AND live K=3 strictly beats K=1 loop-zeroed causal break by >= +10 pp on held-out d>=8."
+    },
+    "F2_XOR_8STATE_TRUTHTABLE": {
+      "false_mirror_pvf": "3-bit (v0, v+, v-) adds <= 0 Miller-Madow bits over monolithic v0 OR best 3-bit Boolean operator gains < +0.05 AUROC over monolithic v0 -> +1 fail tick.",
+      "fold": 2,
+      "fold_2_glass_gate": {
+        "files_present": 0,
+        "status": "STAGED_AWAITING_FOLD1"
+      },
+      "prior_p_not_crap": 0.5,
+      "prior_shannon_bits": 1.0,
+      "true_mirror_pvf": "On held-out 4B glass (50/50 cal/test split, s=0 diff==0.0): 3-bit (v0, v+, v-) beats 100x permutation-null MI p95, achieves positive Miller-Madow delta_MI > 0 over monolithic v0, AND at least one canonical Boolean chain (XNOR-same, XOR-flip, TTF/FFT, or empirical 8-state CV) beats monolithic v0 AUROC by >= +0.05; Tell A (0.8B BS-proximity) beats matched random-trigger null."
+    }
+  },
+  "created_utc": "2026-12-12T17:46:00Z",
+  "fold_protocol": {
+    "fold_1": "Pre-committed TRUE/FALSE mirror evaluation on raw 4B Assume-Crap glass outputs -> emit 1-bit verdict + explicit remaining fouls",
+    "fold_2": "Surgical 1-change counter-test on top foul + 0.8B Plausible-BS Generator Yardstick calibration -> re-gate",
+    "fold_3": "Final seed / cross-arch / null confirmation -> HARD STOP: COMMIT_TO_4B_BREAKER or MOVE_TO_SECONDARY_FAIL_TICK"
+  },
+  "last_evaluated_utc": "2026-12-12T19:34:17Z",
+  "max_folds": 3,
+  "prior_policy": "ASSUME_CRAP_UNTIL_GLASS_FALSIFIES_NULL",
+  "schema": "atlas_micro_shannon_engine_ledger/v1",
+  "sprint_goal": "Minimal Viable Corporate Falsification: 4B Dense Core (Qwen3.5-4B + gemma-4-E4B-it) vertically above Figure 5.1.2.A No-CoT trend line (>= 8.75x at |Delta X| <= 0.05)",
+  "stage2_yardstick_hook": {
+    "existing_raw_08b_bs_bank": [
+      "results/phase4_overnight_20261212/overnight_msla_xdomain_08b_mbpp_raw.jsonl",
+      "results/phase4_overnight_20261212/overnight_msla_xdomain_08b_mmlu_raw.jsonl"
+    ],
+    "name": "0.8B Plausible-BS Generator & Per-Domain aLoRA Yardstick",
+    "rationale": "Qwen3.5-0.8B is below the sub-3B learnability floor (FW-16) yet generates fluent, grammatical, subtly wrong reasoning (74-98% error rate on MBPP/MMLU/GSM8K). Use 0.8B (and ultra-cheap per-domain 0.8B early_half aLoRAs) as a calibrated Plausible-BS yardstick: any 4B falsifier that fails >= 0.90 AUROC on 0.8B fluent BS is killed immediately before auditing harder 4B failures."
+  }
+}

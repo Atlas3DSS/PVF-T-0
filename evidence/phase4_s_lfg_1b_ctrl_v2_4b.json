@@ -1,0 +1,58 @@
+{
+  "arm": "s_lfg_1b_ctrl_v2_4b",
+  "deltanet_layers_patched": 0,
+  "eval_causal_break_beta_le_1": null,
+  "eval_causal_break_rank1_only_beta2_zero": null,
+  "eval_live_dp2": {
+    "parity": {
+      "by_depth": {
+        "16": 0.5625,
+        "32": 0.375,
+        "4": 1.0,
+        "8": 1.0
+      },
+      "overall": 0.7344
+    },
+    "register_machine": {
+      "by_depth": {
+        "12": 0.5,
+        "2": 1.0,
+        "4": 1.0,
+        "6": 0.9167,
+        "8": 1.0
+      },
+      "overall": 0.8833
+    },
+    "s5_perm": {
+      "by_depth": {
+        "12": 0.375,
+        "2": 1.0,
+        "4": 1.0,
+        "6": 1.0,
+        "8": 0.8125
+      },
+      "overall": 0.8375
+    },
+    "signed_accumulator": {
+      "by_depth": {
+        "12": 0.25,
+        "2": 1.0,
+        "4": 1.0,
+        "6": 1.0,
+        "8": 1.0
+      },
+      "overall": 0.85
+    },
+    "spectral": {},
+    "x_mcq": 0.7
+  },
+  "first_100_ce": 0.67354,
+  "last_100_ce": 0.0882,
+  "lora_modules_replaced": 248,
+  "model_dir": "Qwen3.5-4B",
+  "param_mode": "control_no_hh",
+  "schema": "ferm_phase4_s_lfg_1b_deltaproduct_r2/v1",
+  "torch_device_name": "Tesla V100-PCIE-32GB",
+  "train_steps": 8000,
+  "wall_s": 4002.56
+}

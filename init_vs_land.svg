@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="920" height="874" viewBox="0 0 920 874" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="920" height="874" fill="#ffffff"/>
+<text x="20" y="28" font-size="17" font-weight="700" fill="#1f2328">Phase 4 (4B Core) Live Fill: Init (Hollow) &#x2192; Land (Solid) — Click Any Dot to Open Evidence JSON</text>
+<text x="20" y="48" font-size="12" fill="#57606a">Generated deterministically from verified JSONs on disk (2026-12-12T19:41:53Z). Green=TRUE_MIRROR | Red=FALSE_MIRROR | Amber=IN_FLIGHT.</text>
+<line x1="36.0" x2="36.0" y1="70" y2="848" stroke="#eaeef2"/>
+<text x="36.0" y="64" font-size="11" fill="#656d76" text-anchor="middle">0%</text>
+<line x1="248.0" x2="248.0" y1="70" y2="848" stroke="#eaeef2"/>
+<text x="248.0" y="64" font-size="11" fill="#656d76" text-anchor="middle">25%</text>
+<line x1="460.0" x2="460.0" y1="70" y2="848" stroke="#eaeef2"/>
+<text x="460.0" y="64" font-size="11" fill="#656d76" text-anchor="middle">50%</text>
+<line x1="672.0" x2="672.0" y1="70" y2="848" stroke="#eaeef2"/>
+<text x="672.0" y="64" font-size="11" fill="#656d76" text-anchor="middle">75%</text>
+<line x1="884.0" x2="884.0" y1="70" y2="848" stroke="#eaeef2"/>
+<text x="884.0" y="64" font-size="11" fill="#656d76" text-anchor="middle">100%</text>
+<a xlink:href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c1_hh_ctrl_10k_4b.json" href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c1_hh_ctrl_10k_4b.json" target="_top"><title>C1_HH10_D16 | OOD Parity d=16 | TRUE_MIRROR | fouls=[&#x27;X_mcq drift &gt; 5pp (0.5833 vs vanilla 0.7167)&#x27;] | evidence/phase4_ac4b_c1_hh_ctrl_10k_4b.json</title>
+<text x="20" y="98" font-size="12.5" font-weight="600" fill="#1f2328">[F1] C1 · Zero-Init HH 10K vs Matched Ctrl (Parity d=16)</text>
+<text x="900" y="98" font-size="12" font-weight="600" fill="#1a7f37" text-anchor="end">56.2% &#x2192; 100.0%  (+43.8 pp · TRUE_MIRROR)</text>
+<line x1="513.0" x2="884.0" y1="114" y2="114" stroke="#1a7f37" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="513.0" cy="114" r="5.5" fill="#ffffff" stroke="#656d76" stroke-width="2"/>
+<circle cx="884.0" cy="114" r="6.5" fill="#1a7f37" stroke="#ffffff" stroke-width="1.2"/>
+</a>
+<a xlink:href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json" href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json" target="_top"><title>C1_HH14_D32 | OOD Parity d=32 | PENDING | fouls=[] | pending</title>
+<text x="20" y="148" font-size="12.5" font-weight="600" fill="#1f2328">[F1] C1b · Zero-Init HH 14K lr=2.5e-2 (Parity d=32)</text>
+<text x="900" y="148" font-size="12" font-weight="600" fill="#bf8700" text-anchor="end">Init 56.2% &#x2192; IN_FLIGHT</text>
+<line x1="513.0" x2="884.0" y1="164" y2="164" stroke="#d0d7de" stroke-dasharray="4,4" stroke-width="2"/>
+<circle cx="513.0" cy="164" r="5.5" fill="#ffffff" stroke="#bf8700" stroke-width="2"/>
+</a>
+<a xlink:href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json" href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json" target="_top"><title>C2_EH3_4B | OOD MMLU-Pro AUROC | PENDING | fouls=[] | pending</title>
+<text x="20" y="198" font-size="12.5" font-weight="600" fill="#1f2328">[F1] C2a · early_half aLoRA 3-Seed OOD MMLU-200</text>
+<text x="900" y="198" font-size="12" font-weight="600" fill="#bf8700" text-anchor="end">IN_FLIGHT (baking on GPU)</text>
+<line x1="36.0" x2="884.0" y1="214" y2="214" stroke="#eaeef2" stroke-dasharray="4,4" stroke-width="2"/>
+<circle cx="460.0" cy="214" r="5" fill="#bf8700" fill-opacity="0.55"/>
+</a>
+<a xlink:href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json" href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json" target="_top"><title>C2_EH2_G4 | OOD MMLU-Pro AUROC | PENDING | fouls=[] | pending</title>
+<text x="20" y="248" font-size="12.5" font-weight="600" fill="#1f2328">[F1] C2b · early_half aLoRA 2-Seed OOD MMLU-200</text>
+<text x="900" y="248" font-size="12" font-weight="600" fill="#bf8700" text-anchor="end">IN_FLIGHT (baking on GPU)</text>
+<line x1="36.0" x2="884.0" y1="264" y2="264" stroke="#eaeef2" stroke-dasharray="4,4" stroke-width="2"/>
+<circle cx="460.0" cy="264" r="5" fill="#bf8700" fill-opacity="0.55"/>
+</a>
+<a xlink:href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json" href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json" target="_top"><title>C3_PASS1_4B | GSM8K-200 Pass@1 | PENDING | fouls=[] | pending</title>
+<text x="20" y="298" font-size="12.5" font-weight="600" fill="#1f2328">[F1] C3 · Real GSM8K aLoRA -&gt; Pass@1 (Qwen3.5-4B)</text>
+<text x="900" y="298" font-size="12" font-weight="600" fill="#bf8700" text-anchor="end">IN_FLIGHT (baking on GPU)</text>
+<line x1="36.0" x2="884.0" y1="314" y2="314" stroke="#eaeef2" stroke-dasharray="4,4" stroke-width="2"/>
+<circle cx="460.0" cy="314" r="5" fill="#bf8700" fill-opacity="0.55"/>
+</a>
+<a xlink:href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json" href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json" target="_top"><title>C3_PASS1_G4 | GSM8K-200 Pass@1 | PENDING | fouls=[] | pending</title>
+<text x="20" y="348" font-size="12.5" font-weight="600" fill="#1f2328">[F1] C3 · Real GSM8K aLoRA -&gt; Pass@1 (gemma-4-E4B-it)</text>
+<text x="900" y="348" font-size="12" font-weight="600" fill="#bf8700" text-anchor="end">IN_FLIGHT (baking on GPU)</text>
+<line x1="36.0" x2="884.0" y1="364" y2="364" stroke="#eaeef2" stroke-dasharray="4,4" stroke-width="2"/>
+<circle cx="460.0" cy="364" r="5" fill="#bf8700" fill-opacity="0.55"/>
+</a>
+<a xlink:href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c4_real_plumbing_qwen4b.json" href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c4_real_plumbing_qwen4b.json" target="_top"><title>C4_4B_WH_MMLU | MMLU-Pro-200 Noisy Acc | TRUE_MIRROR | fouls=[] | evidence/phase4_ac4b_c4_real_plumbing_qwen4b.json</title>
+<text x="20" y="398" font-size="12.5" font-weight="600" fill="#1f2328">[F1] C4 · Water-Hammer lam=0.5 vs Hard-Ban (Qwen3.5-4B)</text>
+<text x="900" y="398" font-size="12" font-weight="600" fill="#1a7f37" text-anchor="end">44.0% &#x2192; 49.5%  (+5.5 pp · TRUE_MIRROR)</text>
+<line x1="409.1" x2="455.8" y1="414" y2="414" stroke="#1a7f37" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="409.1" cy="414" r="5.5" fill="#ffffff" stroke="#656d76" stroke-width="2"/>
+<circle cx="455.8" cy="414" r="6.5" fill="#1a7f37" stroke="#ffffff" stroke-width="1.2"/>
+</a>
+<a xlink:href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c4_real_plumbing_qwen4b.json" href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c4_real_plumbing_qwen4b.json" target="_top"><title>C4_4B_PTRAP_MMLU | MMLU-Pro Recovery | TRUE_MIRROR | fouls=[] | evidence/phase4_ac4b_c4_real_plumbing_qwen4b.json</title>
+<text x="20" y="448" font-size="12.5" font-weight="600" fill="#1f2328">[F1] C4 · P-Trap Clean Rollback vs Dirty Retry (MMLU, Qwen3.5-4B)</text>
+<text x="900" y="448" font-size="12" font-weight="600" fill="#1a7f37" text-anchor="end">10.0% &#x2192; 26.0%  (+16.0 pp · TRUE_MIRROR)</text>
+<line x1="120.8" x2="256.5" y1="464" y2="464" stroke="#1a7f37" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="120.8" cy="464" r="5.5" fill="#ffffff" stroke="#656d76" stroke-width="2"/>
+<circle cx="256.5" cy="464" r="6.5" fill="#1a7f37" stroke="#ffffff" stroke-width="1.2"/>
+</a>
+<a xlink:href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c4_real_plumbing_qwen4b.json" href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c4_real_plumbing_qwen4b.json" target="_top"><title>C4_4B_PTRAP_MBPP | MBPP-160 Pass@1 | FALSE_MIRROR | fouls=[&#x27;dirty debug beat clean rollback by 3.17 pp&#x27;] | evidence/phase4_ac4b_c4_real_plumbing_qwen4b.json</title>
+<text x="20" y="498" font-size="12.5" font-weight="600" fill="#1f2328">[F1] C4 · P-Trap Clean Rollback vs Dirty Debug (MBPP, Qwen3.5-4B)</text>
+<text x="900" y="498" font-size="12" font-weight="600" fill="#cf222e" text-anchor="end">63.7% &#x2192; 62.5%  (-1.2 pp · FALSE_MIRROR)</text>
+<line x1="576.6" x2="566.0" y1="514" y2="514" stroke="#cf222e" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="576.6" cy="514" r="5.5" fill="#ffffff" stroke="#656d76" stroke-width="2"/>
+<circle cx="566.0" cy="514" r="6.5" fill="#cf222e" stroke="#ffffff" stroke-width="1.2"/>
+</a>
+<a xlink:href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json" href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json" target="_top"><title>C4_G4_PLUMB | Recovery | PENDING | fouls=[] | pending</title>
+<text x="20" y="548" font-size="12.5" font-weight="600" fill="#1f2328">[F1] C4 · Real Plumbing MMLU/GSM8K/MBPP (gemma-4-E4B-it)</text>
+<text x="900" y="548" font-size="12" font-weight="600" fill="#bf8700" text-anchor="end">IN_FLIGHT (baking on GPU)</text>
+<line x1="36.0" x2="884.0" y1="564" y2="564" stroke="#eaeef2" stroke-dasharray="4,4" stroke-width="2"/>
+<circle cx="460.0" cy="564" r="5" fill="#bf8700" fill-opacity="0.55"/>
+</a>
+<a xlink:href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c5_icot_replay_qwen4b.json" href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c5_icot_replay_qwen4b.json" target="_top"><title>C5_GSM_4B | GSM8K-200 0-CoT Acc | FALSE_MIRROR | fouls=[&#x27;X_mcq replay leak: 0.6667-&gt;0.9333 (|dX|&gt;5pp); reg d50=8.0&lt;14&#x27;] | evidence/phase4_ac4b_c5_icot_replay_qwen4b.json</title>
+<text x="20" y="598" font-size="12.5" font-weight="600" fill="#1f2328">[F1] C5 · iCoT-SI Real GSM8K Strict 0-CoT (Qwen3.5-4B) [FT-23 X-Leak]</text>
+<text x="900" y="598" font-size="12" font-weight="600" fill="#cf222e" text-anchor="end">5.5% &#x2192; 21.5%  (+16.0 pp · FALSE_MIRROR)</text>
+<line x1="82.6" x2="218.3" y1="614" y2="614" stroke="#cf222e" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="82.6" cy="614" r="5.5" fill="#ffffff" stroke="#656d76" stroke-width="2"/>
+<circle cx="218.3" cy="614" r="6.5" fill="#cf222e" stroke="#ffffff" stroke-width="1.2"/>
+</a>
+<a xlink:href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c5_icot_replay_gemma4.json" href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c5_icot_replay_gemma4.json" target="_top"><title>C5_GSM_G4 | GSM8K-200 0-CoT Acc | FALSE_MIRROR | fouls=[&#x27;X_mcq replay leak: 0.7-&gt;0.9333 (|dX|&gt;5pp); reg d50=6.67&lt;14&#x27;] | evidence/phase4_ac4b_c5_icot_replay_gemma4.json</title>
+<text x="20" y="648" font-size="12.5" font-weight="600" fill="#1f2328">[F1] C5 · iCoT-SI Real GSM8K Strict 0-CoT (gemma-4-E4B-it) [FT-23 X-Leak]</text>
+<text x="900" y="648" font-size="12" font-weight="600" fill="#cf222e" text-anchor="end">17.0% &#x2192; 21.0%  (+4.0 pp · FALSE_MIRROR)</text>
+<line x1="180.2" x2="214.1" y1="664" y2="664" stroke="#cf222e" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="180.2" cy="664" r="5.5" fill="#ffffff" stroke="#656d76" stroke-width="2"/>
+<circle cx="214.1" cy="664" r="6.5" fill="#cf222e" stroke="#ffffff" stroke-width="1.2"/>
+</a>
+<a xlink:href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json" href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json" target="_top"><title>F2_2X2_4B | Math/Sci Acc | PENDING | fouls=[] | pending</title>
+<text x="20" y="698" font-size="12.5" font-weight="600" fill="#1f2328">[F2] F2 · Within-Host 2x2 + WW + 16-Gate Bool + CMM Knee (#4842)</text>
+<text x="900" y="698" font-size="12" font-weight="600" fill="#bf8700" text-anchor="end">IN_FLIGHT (baking on GPU)</text>
+<line x1="36.0" x2="884.0" y1="714" y2="714" stroke="#eaeef2" stroke-dasharray="4,4" stroke-width="2"/>
+<circle cx="460.0" cy="714" r="5" fill="#bf8700" fill-opacity="0.55"/>
+</a>
+<a xlink:href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json" href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json" target="_top"><title>F2_LOOP_M2A_4B | Silent State Y_all | PENDING | fouls=[] | pending</title>
+<text x="20" y="748" font-size="12.5" font-weight="600" fill="#1f2328">[F2] F2 · Mode-2 Silent early_half Loop K&lt;=3 Leak-Free (#4843)</text>
+<text x="900" y="748" font-size="12" font-weight="600" fill="#bf8700" text-anchor="end">IN_FLIGHT (baking on GPU)</text>
+<line x1="36.0" x2="884.0" y1="764" y2="764" stroke="#eaeef2" stroke-dasharray="4,4" stroke-width="2"/>
+<circle cx="460.0" cy="764" r="5" fill="#bf8700" fill-opacity="0.55"/>
+</a>
+<a xlink:href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json" href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json" target="_top"><title>F2_XOR8_MATH_4B | Error AUROC | PENDING | fouls=[] | pending</title>
+<text x="20" y="798" font-size="12.5" font-weight="600" fill="#1f2328">[F2] F2 · 8-State (v0,v+,v-) + 16-Gate Bool + CMM Knee (#4844)</text>
+<text x="900" y="798" font-size="12" font-weight="600" fill="#bf8700" text-anchor="end">IN_FLIGHT (baking on GPU)</text>
+<line x1="36.0" x2="884.0" y1="814" y2="814" stroke="#eaeef2" stroke-dasharray="4,4" stroke-width="2"/>
+<circle cx="460.0" cy="814" r="5" fill="#bf8700" fill-opacity="0.55"/>
+</a>
+</svg>
