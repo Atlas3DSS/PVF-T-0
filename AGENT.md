@@ -33,5 +33,6 @@ All individual components build on or benchmark directly against published liter
 - **KV-native & activated LoRA critics:** Kuang et al., *KV-PRM* (`arXiv:2607.09153`, 2026); IBM *aLoRA* (`arXiv:2504.12397`, 2025); Jeon et al., *LRAgent* (ICML 2026)
 - **Weak/amateur hard-negative generation:** Sheng et al., *Regularized Contrastive Decoding* (EMNLP 2025); Wang et al., *CARE* (`arXiv:2512.19554`)
 - **Recurrent depth & fast/slow routing:** Geiping et al., *Huginn* (`arXiv:2502.05171`, 2025); Su et al., *Dualformer* (`arXiv:2410.09918`, 2024); Chen et al., *ReConcile* (2024); *T1* (`arXiv:2504.04718`, ICLR 2026); Deng et al., *iCoT-SI* (`arXiv:2405.14838`, 2024)
+- **Epistemic loops, sycophancy, ACH & premortem:** Chandra, Kleiman-Weiner, Ragan-Kelley & Tenenbaum, *Sycophantic Chatbots Cause Delusional Spiraling, Even in Ideal Bayesians* (`arXiv:2602.19141`, 2026); Cheng, Lee, Khadpe, Yu, Han & Jurafsky, *Sycophantic AI Decreases Prosocial Intentions and Promotes Dependence* (*Science*, `10.1126/science.aec8352` / `arXiv:2510.01395`); *InvThink* (`arXiv:2510.01569`); *ContextCraft* (OpenReview); Heuer, *Analysis of Competing Hypotheses* (1999); Platt, *Strong Inference* (*Science*, 1964); Dwork et al., *Thresholdout* (*Science*, 2015); Wang & Ramdas (*e-Values*, 2022)
 
-*Last deterministic sync: `2026-12-12T21:37:45Z` · Back to [`README.md`](README.md) · Centaur protocol: [`CENTAUR.md`](CENTAUR.md)*
+*Last deterministic sync: `2026-12-12T22:16:51Z` · Back to [`README.md`](README.md) · Centaur protocol: [`CENTAUR.md`](CENTAUR.md)*
