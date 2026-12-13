@@ -2,6 +2,154 @@
   "cmm_curves": [
     {
       "data": {
+        "disagreement_summary_loop": {
+          "curve": [
+            {
+              "acc": 0.4,
+              "cum_mean_toks": 186.7,
+              "delta_acc_pp": 0.0,
+              "k": 0,
+              "pp_per_100_extra_toks": 0.0
+            },
+            {
+              "acc": 0.275,
+              "cum_mean_toks": 421.9,
+              "delta_acc_pp": -12.5,
+              "k": 1,
+              "pp_per_100_extra_toks": -5.315
+            },
+            {
+              "acc": 0.25,
+              "cum_mean_toks": 631.3,
+              "delta_acc_pp": -2.5,
+              "k": 2,
+              "pp_per_100_extra_toks": -1.194
+            },
+            {
+              "acc": 0.2583,
+              "cum_mean_toks": 821.2,
+              "delta_acc_pp": 0.83,
+              "k": 3,
+              "pp_per_100_extra_toks": 0.437
+            }
+          ],
+          "knee_k": 0
+        },
+        "raw_diff_loop": {
+          "curve": [
+            {
+              "acc": 0.4,
+              "cum_mean_toks": 186.7,
+              "delta_acc_pp": 0.0,
+              "k": 0,
+              "pp_per_100_extra_toks": 0.0
+            },
+            {
+              "acc": 0.3417,
+              "cum_mean_toks": 373.7,
+              "delta_acc_pp": -5.83,
+              "k": 1,
+              "pp_per_100_extra_toks": -3.118
+            },
+            {
+              "acc": 0.4,
+              "cum_mean_toks": 544.2,
+              "delta_acc_pp": 5.83,
+              "k": 2,
+              "pp_per_100_extra_toks": 3.42
+            },
+            {
+              "acc": 0.35,
+              "cum_mean_toks": 704.0,
+              "delta_acc_pp": -5.0,
+              "k": 3,
+              "pp_per_100_extra_toks": -3.13
+            }
+          ],
+          "knee_k": 0
+        }
+      },
+      "id": "phase4_fold2_within_host_2x2_qwen4b_math",
+      "kind": "k_loop",
+      "label": "2x2 Loop (math)",
+      "url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_within_host_2x2_qwen4b.json"
+    },
+    {
+      "data": {
+        "disagreement_summary_loop": {
+          "curve": [
+            {
+              "acc": 0.56,
+              "cum_mean_toks": 106.7,
+              "delta_acc_pp": 0.0,
+              "k": 0,
+              "pp_per_100_extra_toks": 0.0
+            },
+            {
+              "acc": 0.58,
+              "cum_mean_toks": 203.6,
+              "delta_acc_pp": 2.0,
+              "k": 1,
+              "pp_per_100_extra_toks": 2.065
+            },
+            {
+              "acc": 0.56,
+              "cum_mean_toks": 254.7,
+              "delta_acc_pp": -2.0,
+              "k": 2,
+              "pp_per_100_extra_toks": -3.911
+            },
+            {
+              "acc": 0.6,
+              "cum_mean_toks": 301.7,
+              "delta_acc_pp": 4.0,
+              "k": 3,
+              "pp_per_100_extra_toks": 8.516
+            }
+          ],
+          "knee_k": 1
+        },
+        "raw_diff_loop": {
+          "curve": [
+            {
+              "acc": 0.56,
+              "cum_mean_toks": 106.7,
+              "delta_acc_pp": 0.0,
+              "k": 0,
+              "pp_per_100_extra_toks": 0.0
+            },
+            {
+              "acc": 0.57,
+              "cum_mean_toks": 179.6,
+              "delta_acc_pp": 1.0,
+              "k": 1,
+              "pp_per_100_extra_toks": 1.372
+            },
+            {
+              "acc": 0.55,
+              "cum_mean_toks": 235.2,
+              "delta_acc_pp": -2.0,
+              "k": 2,
+              "pp_per_100_extra_toks": -3.6
+            },
+            {
+              "acc": 0.57,
+              "cum_mean_toks": 289.9,
+              "delta_acc_pp": 2.0,
+              "k": 3,
+              "pp_per_100_extra_toks": 3.654
+            }
+          ],
+          "knee_k": 1
+        }
+      },
+      "id": "phase4_fold2_within_host_2x2_qwen4b_science",
+      "kind": "k_loop",
+      "label": "2x2 Loop (science)",
+      "url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_within_host_2x2_qwen4b.json"
+    },
+    {
+      "data": {
         "curve": [
           {
             "delta_auroc": 0.0,
@@ -95,7 +243,7 @@
       "url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_xor8_science_qwen4b.json"
     }
   ],
-  "generated_utc": "2026-12-13T01:33:13Z",
+  "generated_utc": "2026-12-13T01:55:13Z",
   "horizon_512a_points": [
     {
       "id": "C1_HH10_PARITY",
@@ -445,22 +593,48 @@
       "x_mcq_land": 0.9333
     },
     {
-      "delta": null,
-      "extra": {},
+      "delta": -0.05,
+      "extra": {
+        "rho_c1_c2": 0.4874,
+        "rho_nc_c1": -0.0
+      },
       "fold": 2,
       "fouls": [],
-      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json",
-      "id": "F2_2X2_4B",
-      "init_val": null,
-      "json_relpath": null,
-      "label": "F2 \u00b7 Within-Host 2x2 + WW + 16-Gate Bool + CMM Knee (#4842)",
-      "land_val": null,
-      "metric": "Math/Sci Acc",
+      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_within_host_2x2_qwen4b.json",
+      "id": "phase4_fold2_within_host_2x2_qwen4b_math",
+      "init_val": 0.4,
+      "json_relpath": "evidence/phase4_fold2_within_host_2x2_qwen4b.json",
+      "label": "F2 \u00b7 Within-Host 2x2 + Loop k<=3 (math, fold2_within_host_2x2_qwen4b)",
+      "land_val": 0.35,
+      "metric": "math Acc",
       "model": "Qwen3.5-4B",
       "regime": "Regime 2 (2x2 Cascade)",
-      "sha256": null,
-      "status": "IN_FLIGHT",
-      "verdict": "PENDING",
+      "sha256": "06d9475de5ae86b6e6b9641aff3c60395a5855f5b19a3c6c402045bfa19b7b46",
+      "status": "LANDED",
+      "verdict": "FALSE_MIRROR",
+      "x_mcq_init": 0.0,
+      "x_mcq_land": 0.0
+    },
+    {
+      "delta": 0.04,
+      "extra": {
+        "rho_c1_c2": 0.6753,
+        "rho_nc_c1": 0.5279
+      },
+      "fold": 2,
+      "fouls": [],
+      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_within_host_2x2_qwen4b.json",
+      "id": "phase4_fold2_within_host_2x2_qwen4b_science",
+      "init_val": 0.56,
+      "json_relpath": "evidence/phase4_fold2_within_host_2x2_qwen4b.json",
+      "label": "F2 \u00b7 Within-Host 2x2 + Loop k<=3 (science, fold2_within_host_2x2_qwen4b)",
+      "land_val": 0.6,
+      "metric": "science Acc",
+      "model": "Qwen3.5-4B",
+      "regime": "Regime 2 (2x2 Cascade)",
+      "sha256": "06d9475de5ae86b6e6b9641aff3c60395a5855f5b19a3c6c402045bfa19b7b46",
+      "status": "LANDED",
+      "verdict": "TRUE_MIRROR",
       "x_mcq_init": 0.0,
       "x_mcq_land": 0.0
     },

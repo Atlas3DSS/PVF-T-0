@@ -235,8 +235,41 @@
       "false_mirror_pvf": "NoCoT errors are strictly a subset of CoT errors (RW == 0) OR rho(NoCoT, CoT1) >= rho(CoT1, CoT2) OR neither 2x2 P-Trap tie-breaker nor bounded k<=3 disagreement-summary loop beats pure CoT_1; specifically for the 3rd-pass disagreement summarizer (t=0.k): if acc_2x2_disagreement_summary_loop_k3 <= acc_2x2_raw_diff_loop_k3, log compaction-drift foul -> +1 fail tick.",
       "fold": 2,
       "fold_2_glass_gate": {
-        "files_present": 0,
-        "status": "STAGED_AWAITING_FOLD1"
+        "bit_verdict": 1,
+        "fouls_logged": [
+          "phase4_fold2_within_host_2x2_qwen4b/math: disagreement_summary_k3 (0.2583) <= raw_diff_k3 (0.35) [compaction-drift foul]",
+          "phase4_fold2_within_host_2x2_qwen4b/math: RW=3, drho=0.4874, tb_lift=-0.1083, sumK3=0.2583 vs rawK3=0.35 vs sc3=0.4583"
+        ],
+        "metrics": {
+          "phase4_fold2_within_host_2x2_qwen4b": {
+            "math": {
+              "RW": 3,
+              "acc_cot1": 0.4,
+              "acc_nocot": 0.0417,
+              "acc_raw_loop_k3": 0.35,
+              "acc_sc3": 0.4583,
+              "acc_sum_loop_k3": 0.2583,
+              "acc_tb1": 0.2917,
+              "delta_rho": 0.4874,
+              "delta_sum_minus_raw": -0.0917,
+              "passed": false
+            },
+            "science": {
+              "RW": 4,
+              "acc_cot1": 0.56,
+              "acc_nocot": 0.38,
+              "acc_raw_loop_k3": 0.57,
+              "acc_sc3": 0.54,
+              "acc_sum_loop_k3": 0.6,
+              "acc_tb1": 0.53,
+              "delta_rho": 0.1474,
+              "delta_sum_minus_raw": 0.03,
+              "passed": true
+            }
+          }
+        },
+        "mirror_hit": "TRUE_MIRROR",
+        "status": "EVALUATED"
       },
       "prior_p_not_crap": 0.5,
       "prior_shannon_bits": 1.0,
@@ -329,7 +362,7 @@
     "fold_2": "Surgical 1-change counter-test on top foul + 0.8B Plausible-BS Generator Yardstick calibration -> re-gate",
     "fold_3": "Final seed / cross-arch / null confirmation -> HARD STOP: COMMIT_TO_4B_BREAKER or MOVE_TO_SECONDARY_FAIL_TICK"
   },
-  "last_evaluated_utc": "2026-12-13T01:32:51Z",
+  "last_evaluated_utc": "2026-12-13T01:55:02Z",
   "max_folds": 3,
   "prior_policy": "ASSUME_CRAP_UNTIL_GLASS_FALSIFIES_NULL",
   "schema": "atlas_micro_shannon_engine_ledger/v1",
