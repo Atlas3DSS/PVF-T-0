@@ -92,11 +92,49 @@
       "false_mirror_pvf": "Hard ban ties/beats soft damping on real tasks OR dirty in-context retry beats clean P-Trap rollback across real multi-token benchmarks -> +1 fail tick.",
       "fold": 1,
       "fold_1_glass_gate": {
-        "files_present": {
-          "g4": false,
-          "q4": true
+        "bit_verdict": 1,
+        "fouls_logged": [
+          "qwen4b MBPP dirty debug beat clean P-Trap (-3.17 pp)",
+          "gemma4 MBPP dirty debug beat clean P-Trap (-35.46 pp)"
+        ],
+        "metrics": {
+          "gemma4": {
+            "gsm_wh_soft_vs_inf": [
+              0.185,
+              0.15,
+              0.175
+            ],
+            "mmlu_wh_soft_vs_inf": [
+              0.36,
+              0.315,
+              0.375
+            ],
+            "ptrap_deltas_pp": {
+              "gsm8k": 10.0,
+              "mbpp": -35.46,
+              "mmlu": 16.0
+            }
+          },
+          "qwen4b": {
+            "gsm_wh_soft_vs_inf": [
+              0.065,
+              0.06,
+              0.065
+            ],
+            "mmlu_wh_soft_vs_inf": [
+              0.495,
+              0.44,
+              0.48
+            ],
+            "ptrap_deltas_pp": {
+              "gsm8k": -2.0,
+              "mbpp": -3.17,
+              "mmlu": 16.0
+            }
+          }
         },
-        "status": "PENDING_GLASS"
+        "mirror_hit": "TRUE_MIRROR",
+        "status": "EVALUATED"
       },
       "prior_p_not_crap": 0.5,
       "prior_shannon_bits": 1.0,
@@ -157,9 +195,18 @@
         "bit_verdict": 0,
         "fouls_logged": [
           "math_qwen4b: t2_08b=0.9672 vs toy=0.9176 (delta=+0.0496), t1_floor=0.9816, s0=0.0",
+          "code_qwen4b: t2_08b=0.8247 vs toy=0.8299 (delta=-0.0052), t1_floor=0.7375, s0=0.0",
           "science_qwen4b: t2_08b=0.8311 vs toy=0.79 (delta=+0.0411), t1_floor=0.9374, s0=0.0"
         ],
         "metrics": {
+          "code_qwen4b": {
+            "delta_vs_toy": -0.0052,
+            "s0_diff": 0.0,
+            "t1_floor": 0.7375,
+            "t2_08b_bs": 0.8247,
+            "t2_4b_self": 0.8464,
+            "t2_toy": 0.8299
+          },
           "math_qwen4b": {
             "delta_vs_toy": 0.0496,
             "s0_diff": 0.0,
@@ -282,7 +329,7 @@
     "fold_2": "Surgical 1-change counter-test on top foul + 0.8B Plausible-BS Generator Yardstick calibration -> re-gate",
     "fold_3": "Final seed / cross-arch / null confirmation -> HARD STOP: COMMIT_TO_4B_BREAKER or MOVE_TO_SECONDARY_FAIL_TICK"
   },
-  "last_evaluated_utc": "2026-12-13T01:11:13Z",
+  "last_evaluated_utc": "2026-12-13T01:32:51Z",
   "max_folds": 3,
   "prior_policy": "ASSUME_CRAP_UNTIL_GLASS_FALSIFIES_NULL",
   "schema": "atlas_micro_shannon_engine_ledger/v1",

@@ -45,7 +45,7 @@
 <script>
 const BUNDLE = {
   "schema": "atlas_phase4_live_dashboard/v1",
-  "generated_utc": "2026-12-13T01:11:36Z",
+  "generated_utc": "2026-12-13T01:33:13Z",
   "repo_blob_base": "https://github.com/Atlas3DSS/PVF-T-0/blob/main",
   "points": [
     {
@@ -240,23 +240,67 @@ const BUNDLE = {
       "extra": {}
     },
     {
-      "id": "C4_G4_PLUMB",
+      "id": "C4_G4_WH_MMLU",
       "fold": 1,
-      "label": "C4 \u00b7 Real Plumbing MMLU/GSM8K/MBPP (gemma-4-E4B-it)",
+      "label": "C4 \u00b7 Water-Hammer lam=0.5 vs Hard-Ban (gemma-4-E4B-it)",
       "model": "gemma-4-E4B-it",
       "regime": "Regime 2 (Plumbing)",
-      "metric": "Recovery",
-      "init_val": null,
-      "land_val": null,
-      "delta": null,
-      "x_mcq_init": null,
-      "x_mcq_land": null,
-      "status": "IN_FLIGHT",
-      "verdict": "PENDING",
+      "metric": "MMLU-Pro-200 Noisy Acc",
+      "init_val": 0.315,
+      "land_val": 0.36,
+      "delta": 0.045,
+      "x_mcq_init": 0.0,
+      "x_mcq_land": 0.0,
+      "status": "LANDED",
+      "verdict": "TRUE_MIRROR",
       "fouls": [],
-      "json_relpath": null,
-      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json",
-      "sha256": null,
+      "json_relpath": "evidence/phase4_ac4b_c4_real_plumbing_gemma4.json",
+      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c4_real_plumbing_gemma4.json",
+      "sha256": "2a8712b28eaf46c60ccfaac526d5cf930ee0bd98d827624a7d88dec7a3de2efa",
+      "extra": {
+        "base_lam0": 0.375
+      }
+    },
+    {
+      "id": "C4_G4_PTRAP_MMLU",
+      "fold": 1,
+      "label": "C4 \u00b7 P-Trap Clean Rollback vs Dirty Retry (MMLU, gemma-4-E4B-it)",
+      "model": "gemma-4-E4B-it",
+      "regime": "Regime 2 (Plumbing)",
+      "metric": "MMLU-Pro Recovery",
+      "init_val": 0.14,
+      "land_val": 0.3,
+      "delta": 0.16,
+      "x_mcq_init": 0.0,
+      "x_mcq_land": 0.0,
+      "status": "LANDED",
+      "verdict": "TRUE_MIRROR",
+      "fouls": [],
+      "json_relpath": "evidence/phase4_ac4b_c4_real_plumbing_gemma4.json",
+      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c4_real_plumbing_gemma4.json",
+      "sha256": "2a8712b28eaf46c60ccfaac526d5cf930ee0bd98d827624a7d88dec7a3de2efa",
+      "extra": {}
+    },
+    {
+      "id": "C4_G4_PTRAP_MBPP",
+      "fold": 1,
+      "label": "C4 \u00b7 P-Trap Clean Rollback vs Dirty Debug (MBPP, gemma-4-E4B-it)",
+      "model": "gemma-4-E4B-it",
+      "regime": "Regime 2 (Plumbing)",
+      "metric": "MBPP-160 Pass@1",
+      "init_val": 0.4313,
+      "land_val": 0.1187,
+      "delta": -0.3126,
+      "x_mcq_init": 0.0,
+      "x_mcq_land": 0.0,
+      "status": "LANDED",
+      "verdict": "FALSE_MIRROR",
+      "fouls": [
+        "dirty debug beat clean rollback by 35.46 pp"
+      ],
+      "json_relpath": "evidence/phase4_ac4b_c4_real_plumbing_gemma4.json",
+      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c4_real_plumbing_gemma4.json",
+      "sha256": "2a8712b28eaf46c60ccfaac526d5cf930ee0bd98d827624a7d88dec7a3de2efa",
       "extra": {}
     },
     {

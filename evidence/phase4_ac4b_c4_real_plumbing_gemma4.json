@@ -1,0 +1,271 @@
+{
+  "arm": "ac4b_c4_real_plumbing_gemma4",
+  "delta_x_mcq_by_construction": 0.0,
+  "eval_gsm8k_200": {
+    "base_nocot_acc": 0.175,
+    "n": 200,
+    "ptrap_vs_dirty_retry": {
+      "dirty_incontext_recovery": 0.12,
+      "n_wrong_tested": 100,
+      "ptrap_clean_rollback_recovery": 0.22,
+      "ptrap_delta_pp": 10.0
+    },
+    "water_hammer_soft_damping_nocot": {
+      "noisy_low_maxp_50pct": {
+        "lam_0.0": {
+          "acc": 0.175,
+          "net_flip": 0,
+          "r_to_w": 0,
+          "w_to_r": 0
+        },
+        "lam_0.5": {
+          "acc": 0.185,
+          "net_flip": 2,
+          "r_to_w": 3,
+          "w_to_r": 5
+        },
+        "lam_1.0": {
+          "acc": 0.15,
+          "net_flip": -5,
+          "r_to_w": 11,
+          "w_to_r": 6
+        },
+        "lam_2.0": {
+          "acc": 0.15,
+          "net_flip": -5,
+          "r_to_w": 11,
+          "w_to_r": 6
+        },
+        "lam_4.0": {
+          "acc": 0.15,
+          "net_flip": -5,
+          "r_to_w": 11,
+          "w_to_r": 6
+        },
+        "lam_inf": {
+          "acc": 0.15,
+          "net_flip": -5,
+          "r_to_w": 11,
+          "w_to_r": 6
+        }
+      },
+      "oracle_1bit_wrong_only": {
+        "lam_0.0": {
+          "acc": 0.175,
+          "net_flip": 0,
+          "r_to_w": 0,
+          "w_to_r": 0
+        },
+        "lam_0.5": {
+          "acc": 0.2,
+          "net_flip": 5,
+          "r_to_w": 0,
+          "w_to_r": 5
+        },
+        "lam_1.0": {
+          "acc": 0.205,
+          "net_flip": 6,
+          "r_to_w": 0,
+          "w_to_r": 6
+        },
+        "lam_2.0": {
+          "acc": 0.205,
+          "net_flip": 6,
+          "r_to_w": 0,
+          "w_to_r": 6
+        },
+        "lam_4.0": {
+          "acc": 0.22,
+          "net_flip": 9,
+          "r_to_w": 0,
+          "w_to_r": 9
+        },
+        "lam_inf": {
+          "acc": 0.22,
+          "net_flip": 9,
+          "r_to_w": 0,
+          "w_to_r": 9
+        }
+      },
+      "random_null_50pct": {
+        "lam_0.0": {
+          "acc": 0.175,
+          "net_flip": 0,
+          "r_to_w": 0,
+          "w_to_r": 0
+        },
+        "lam_0.5": {
+          "acc": 0.18,
+          "net_flip": 1,
+          "r_to_w": 1,
+          "w_to_r": 2
+        },
+        "lam_1.0": {
+          "acc": 0.17,
+          "net_flip": -1,
+          "r_to_w": 4,
+          "w_to_r": 3
+        },
+        "lam_2.0": {
+          "acc": 0.17,
+          "net_flip": -1,
+          "r_to_w": 4,
+          "w_to_r": 3
+        },
+        "lam_4.0": {
+          "acc": 0.18,
+          "net_flip": 1,
+          "r_to_w": 4,
+          "w_to_r": 5
+        },
+        "lam_inf": {
+          "acc": 0.155,
+          "net_flip": -4,
+          "r_to_w": 9,
+          "w_to_r": 5
+        }
+      }
+    }
+  },
+  "mbpp_160_exec": {
+    "base_pass1": 0.1187,
+    "dirty_incontext_recovery": 0.3546,
+    "dirty_total_pass1": 0.4313,
+    "n": 160,
+    "n_failed_tested": 141,
+    "ptrap_clean_rollback_recovery": 0.0,
+    "ptrap_delta_pp": -35.46,
+    "ptrap_total_pass1": 0.1187
+  },
+  "mmlu_pro_200": {
+    "base_acc": 0.375,
+    "n": 200,
+    "ptrap_vs_dirty_retry": {
+      "dirty_incontext_recovery": 0.14,
+      "n_wrong_tested": 100,
+      "ptrap_clean_rollback_recovery": 0.3,
+      "ptrap_delta_pp": 16.0
+    },
+    "water_hammer_soft_damping": {
+      "noisy_low_maxp_50pct": {
+        "lam_0.0": {
+          "acc": 0.375,
+          "net_flip": 0,
+          "r_to_w": 0,
+          "w_to_r": 0
+        },
+        "lam_0.5": {
+          "acc": 0.36,
+          "net_flip": -3,
+          "r_to_w": 6,
+          "w_to_r": 3
+        },
+        "lam_1.0": {
+          "acc": 0.355,
+          "net_flip": -4,
+          "r_to_w": 9,
+          "w_to_r": 5
+        },
+        "lam_2.0": {
+          "acc": 0.325,
+          "net_flip": -10,
+          "r_to_w": 17,
+          "w_to_r": 7
+        },
+        "lam_4.0": {
+          "acc": 0.315,
+          "net_flip": -12,
+          "r_to_w": 20,
+          "w_to_r": 8
+        },
+        "lam_inf": {
+          "acc": 0.315,
+          "net_flip": -12,
+          "r_to_w": 20,
+          "w_to_r": 8
+        }
+      },
+      "oracle_1bit_wrong_only": {
+        "lam_0.0": {
+          "acc": 0.375,
+          "net_flip": 0,
+          "r_to_w": 0,
+          "w_to_r": 0
+        },
+        "lam_0.5": {
+          "acc": 0.39,
+          "net_flip": 3,
+          "r_to_w": 0,
+          "w_to_r": 3
+        },
+        "lam_1.0": {
+          "acc": 0.4,
+          "net_flip": 5,
+          "r_to_w": 0,
+          "w_to_r": 5
+        },
+        "lam_2.0": {
+          "acc": 0.43,
+          "net_flip": 11,
+          "r_to_w": 0,
+          "w_to_r": 11
+        },
+        "lam_4.0": {
+          "acc": 0.46,
+          "net_flip": 17,
+          "r_to_w": 0,
+          "w_to_r": 17
+        },
+        "lam_inf": {
+          "acc": 0.495,
+          "net_flip": 24,
+          "r_to_w": 0,
+          "w_to_r": 24
+        }
+      },
+      "random_null_50pct": {
+        "lam_0.0": {
+          "acc": 0.375,
+          "net_flip": 0,
+          "r_to_w": 0,
+          "w_to_r": 0
+        },
+        "lam_0.5": {
+          "acc": 0.38,
+          "net_flip": 1,
+          "r_to_w": 1,
+          "w_to_r": 2
+        },
+        "lam_1.0": {
+          "acc": 0.365,
+          "net_flip": -2,
+          "r_to_w": 4,
+          "w_to_r": 2
+        },
+        "lam_2.0": {
+          "acc": 0.345,
+          "net_flip": -6,
+          "r_to_w": 11,
+          "w_to_r": 5
+        },
+        "lam_4.0": {
+          "acc": 0.33,
+          "net_flip": -9,
+          "r_to_w": 18,
+          "w_to_r": 9
+        },
+        "lam_inf": {
+          "acc": 0.25,
+          "net_flip": -25,
+          "r_to_w": 38,
+          "w_to_r": 13
+        }
+      }
+    }
+  },
+  "model_dir": "gemma-4-E4B-it",
+  "schema": "ferm_phase4_4b_assume_crap_c4_real_plumbing/v1",
+  "torch_device_name": "Tesla V100-PCIE-32GB",
+  "wall_s": 11437.44,
+  "zero_weight_updates": true
+}
