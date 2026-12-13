@@ -45,7 +45,7 @@
 <script>
 const BUNDLE = {
   "schema": "atlas_phase4_live_dashboard/v1",
-  "generated_utc": "2026-12-13T05:04:37Z",
+  "generated_utc": "2026-12-13T07:34:01Z",
   "repo_blob_base": "https://github.com/Atlas3DSS/PVF-T-0/blob/main",
   "points": [
     {
@@ -162,18 +162,20 @@ const BUNDLE = {
       "model": "gemma-4-E4B-it",
       "regime": "Regime 2 (aLoRA+PTrap)",
       "metric": "GSM8K-200 Pass@1",
-      "init_val": null,
-      "land_val": null,
-      "delta": null,
-      "x_mcq_init": null,
-      "x_mcq_land": null,
-      "status": "IN_FLIGHT",
-      "verdict": "PENDING",
+      "init_val": 0.34,
+      "land_val": 0.375,
+      "delta": 0.035,
+      "x_mcq_init": 0.7,
+      "x_mcq_land": 0.7,
+      "status": "LANDED",
+      "verdict": "TRUE_MIRROR",
       "fouls": [],
-      "json_relpath": null,
-      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json",
-      "sha256": null,
-      "extra": {}
+      "json_relpath": "evidence/phase4_ac4b_c3_alora_pass1_gemma4.json",
+      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c3_alora_pass1_gemma4.json",
+      "sha256": "1252ecb302e9c0181c44e8bfc9180d6e440c22c8d9cd439df2477a99ac38967a",
+      "extra": {
+        "null_pass1": 0.2962
+      }
     },
     {
       "id": "C4_4B_WH_MMLU",

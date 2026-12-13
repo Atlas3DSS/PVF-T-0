@@ -20,4 +20,4 @@ python3 pvf_ratchet_lint.py --n 200 --w2r 32 --r2w 2 --fold 2 --k-arms 3 --delta
 
 Returns exact discrete McNemar `p`, OBF/Holm cutoff, Russo-Zou floor, small-`N` Type-M warning, and a binary `PASS_SCREEN` / `PASS_CONFIRMED` / `IN_THE_FUZZ` / `FAIL` verdict.
 
-*Last deterministic sync: `2026-12-13T05:04:37Z` · Back to [`README.md`](README.md) · Machine contract: [`AGENT.md`](AGENT.md)*
+*Last deterministic sync: `2026-12-13T07:34:01Z` · Back to [`README.md`](README.md) · Machine contract: [`AGENT.md`](AGENT.md)*

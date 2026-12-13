@@ -1,0 +1,189 @@
+{
+  "arm": "ac4b_c3_alora_pass1_gemma4",
+  "authentic_train_pool": {
+    "balanced_n": 300,
+    "neg_raw": 449,
+    "pos_raw": 150
+  },
+  "disjoint_train_eval_verified": true,
+  "eval_gsm8k_sha256": "8fce556765c86cd60dbde3890f9763f5eb14a99e10d7fb8aea0cf83d5a7d9dfe",
+  "heldout_eval_gsm8k_200": {
+    "end_to_end_pass1_conversion": {
+      "alora_s05_top35": {
+        "effective_pass_cost_x": 1.35,
+        "net_flip": 4,
+        "pass1_acc": 0.36,
+        "r_to_w": 0,
+        "trigger_rate": 0.35,
+        "w_to_r": 4
+      },
+      "alora_s10_top35": {
+        "effective_pass_cost_x": 1.35,
+        "net_flip": 4,
+        "pass1_acc": 0.36,
+        "r_to_w": 0,
+        "trigger_rate": 0.35,
+        "w_to_r": 4
+      },
+      "alora_s_+0.50_discrete_ptrap": {
+        "effective_pass_cost_x": 1.61,
+        "net_flip": 7,
+        "pass1_acc": 0.375,
+        "r_to_w": 1,
+        "trigger_rate": 0.61,
+        "w_to_r": 8
+      },
+      "alora_s_+1.00_discrete_ptrap": {
+        "effective_pass_cost_x": 1.61,
+        "net_flip": 7,
+        "pass1_acc": 0.375,
+        "r_to_w": 1,
+        "trigger_rate": 0.61,
+        "w_to_r": 8
+      },
+      "base_greedy_1x": {
+        "effective_pass_cost_x": 1.0,
+        "pass1_acc": 0.34
+      },
+      "matched_k_random_null_for_s_+0.50": {
+        "k": 122,
+        "pass1_acc_mean_25": 0.2962
+      },
+      "matched_k_random_null_for_s_+1.00": {
+        "k": 122,
+        "pass1_acc_mean_25": 0.2948
+      },
+      "matched_k_seq_logp_for_s_+0.50": {
+        "effective_pass_cost_x": 1.61,
+        "net_flip": -15,
+        "pass1_acc": 0.265,
+        "r_to_w": 19,
+        "trigger_rate": 0.61,
+        "w_to_r": 4
+      },
+      "matched_k_seq_logp_for_s_+1.00": {
+        "effective_pass_cost_x": 1.61,
+        "net_flip": -15,
+        "pass1_acc": 0.265,
+        "r_to_w": 19,
+        "trigger_rate": 0.61,
+        "w_to_r": 4
+      },
+      "oracle_1bit_ptrap_upper_bound": {
+        "effective_pass_cost_x": 1.66,
+        "net_flip": 9,
+        "pass1_acc": 0.385,
+        "r_to_w": 0,
+        "trigger_rate": 0.66,
+        "w_to_r": 9
+      },
+      "sc3_disagree_top35": {
+        "effective_pass_cost_x": 1.35,
+        "net_flip": 5,
+        "pass1_acc": 0.365,
+        "r_to_w": 2,
+        "trigger_rate": 0.35,
+        "w_to_r": 7
+      },
+      "sc3_majority_3x": {
+        "effective_pass_cost_x": 3.0,
+        "pass1_acc": 0.375
+      },
+      "seq_logp_top35": {
+        "effective_pass_cost_x": 1.35,
+        "net_flip": -8,
+        "pass1_acc": 0.3,
+        "r_to_w": 12,
+        "trigger_rate": 0.35,
+        "w_to_r": 4
+      }
+    },
+    "error_detection_auroc": {
+      "alora_s_+0.00_base": 0.9655,
+      "alora_s_+0.50": 0.9921,
+      "alora_s_+1.00": 0.9928,
+      "sc3_disagree": 0.8618,
+      "seq_mean_logp": 0.5242
+    },
+    "n": 200
+  },
+  "injection_info": {
+    "layer_types": {
+      "0": "full_attn",
+      "1": "full_attn",
+      "10": "full_attn",
+      "11": "full_attn",
+      "12": "full_attn",
+      "13": "full_attn",
+      "14": "full_attn",
+      "15": "full_attn",
+      "16": "full_attn",
+      "17": "full_attn",
+      "18": "full_attn",
+      "19": "full_attn",
+      "2": "full_attn",
+      "20": "full_attn",
+      "21": "full_attn",
+      "22": "full_attn",
+      "23": "full_attn",
+      "24": "full_attn",
+      "25": "full_attn",
+      "26": "full_attn",
+      "27": "full_attn",
+      "28": "full_attn",
+      "29": "full_attn",
+      "3": "full_attn",
+      "30": "full_attn",
+      "31": "full_attn",
+      "32": "full_attn",
+      "33": "full_attn",
+      "34": "full_attn",
+      "35": "full_attn",
+      "36": "full_attn",
+      "37": "full_attn",
+      "38": "full_attn",
+      "39": "full_attn",
+      "4": "full_attn",
+      "40": "full_attn",
+      "41": "full_attn",
+      "5": "full_attn",
+      "6": "full_attn",
+      "7": "full_attn",
+      "8": "full_attn",
+      "9": "full_attn"
+    },
+    "n_layers": 42,
+    "replaced": 147
+  },
+  "layer_band": "early_half",
+  "mmlu_pro_sha256": "86c56ee1eebb56a8f1c13f41ed6635c8c8255a870861175dccf697ce898b71cb",
+  "model_dir": "gemma-4-E4B-it",
+  "schema": "ferm_phase4_4b_assume_crap_c3_alora_pass1/v1",
+  "seed": 101,
+  "torch_device_name": "Tesla V100-PCIE-32GB",
+  "train_gsm8k_sha256": "253e6bf4a011cecc1cc96f29f2721d219d622d55c4c46165e0ce1deb0789c3f4",
+  "train_stats": {
+    "first_100_loss": 0.91766,
+    "last_100_loss": 0.21197,
+    "n_train_pairs": 300,
+    "total_steps": 600,
+    "wall_s": 633.55
+  },
+  "wall_s": 21403.73,
+  "x_mcq_bit_exact_audit": {
+    "always_on_s1": {
+      "max_abs_logit_diff_vs_frozen_base": 24.9375,
+      "x_mcq_acc": 0.6833
+    },
+    "untriggered_s0": {
+      "max_abs_logit_diff_vs_frozen_base": 0.0,
+      "x_mcq_acc": 0.7
+    }
+  },
+  "zero_shot_ood_mmlu_pro_200": {
+    "alora_s_+0.00_base_auroc": 0.7066,
+    "alora_s_+0.50_auroc": 0.7201,
+    "alora_s_+1.00_auroc": 0.7313,
+    "n": 200
+  }
+}
