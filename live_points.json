@@ -95,7 +95,7 @@
       "url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_xor8_science_qwen4b.json"
     }
   ],
-  "generated_utc": "2026-12-13T00:49:58Z",
+  "generated_utc": "2026-12-13T01:11:36Z",
   "horizon_512a_points": [
     {
       "id": "C1_HH10_PARITY",
@@ -225,24 +225,26 @@
       "x_mcq_land": 0.7
     },
     {
-      "delta": null,
-      "extra": {},
+      "delta": 0.02,
+      "extra": {
+        "null_pass1": 0.2338
+      },
       "fold": 1,
       "fouls": [],
-      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/MICRO_SHANNON_LEDGER.json",
+      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c3_alora_pass1_qwen4b.json",
       "id": "C3_PASS1_4B",
-      "init_val": null,
-      "json_relpath": null,
+      "init_val": 0.31,
+      "json_relpath": "evidence/phase4_ac4b_c3_alora_pass1_qwen4b.json",
       "label": "C3 \u00b7 Real GSM8K aLoRA -> Pass@1 (Qwen3.5-4B)",
-      "land_val": null,
+      "land_val": 0.33,
       "metric": "GSM8K-200 Pass@1",
       "model": "Qwen3.5-4B",
       "regime": "Regime 2 (aLoRA+PTrap)",
-      "sha256": null,
-      "status": "IN_FLIGHT",
-      "verdict": "PENDING",
-      "x_mcq_init": null,
-      "x_mcq_land": null
+      "sha256": "aea0a33878311837a7660a731201291814d4b35282e64a2f4a5cd09be3b70412",
+      "status": "LANDED",
+      "verdict": "TRUE_MIRROR",
+      "x_mcq_init": 0.7,
+      "x_mcq_land": 0.7
     },
     {
       "delta": null,

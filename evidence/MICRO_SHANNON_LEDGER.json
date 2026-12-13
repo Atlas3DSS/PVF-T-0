@@ -68,11 +68,21 @@
       "false_mirror_pvf": "Overfits train_gsm8k_clean (eval AUROC <= seq_mean_logp) OR aLoRA-gated P-Trap Pass@1 ties/loses to matched-k random-trigger null -> +1 fail tick.",
       "fold": 1,
       "fold_1_glass_gate": {
-        "files_present": {
-          "g4": false,
-          "q4": false
+        "fouls_logged": [],
+        "per_model": {
+          "qwen4b": {
+            "alora_best_pass1": 0.33,
+            "auroc_best": 0.9778,
+            "auroc_seq_logp": 0.5977,
+            "base_pass1": 0.31,
+            "null_pass1": 0.2338,
+            "ood_mmlu_best": 0.7799,
+            "passed": true,
+            "s0_diff": 0.0,
+            "sc3_pass1": 0.325
+          }
         },
-        "status": "PENDING_GLASS"
+        "status": "PARTIAL_GLASS"
       },
       "prior_p_not_crap": 0.5,
       "prior_shannon_bits": 1.0,
@@ -272,7 +282,7 @@
     "fold_2": "Surgical 1-change counter-test on top foul + 0.8B Plausible-BS Generator Yardstick calibration -> re-gate",
     "fold_3": "Final seed / cross-arch / null confirmation -> HARD STOP: COMMIT_TO_4B_BREAKER or MOVE_TO_SECONDARY_FAIL_TICK"
   },
-  "last_evaluated_utc": "2026-12-13T00:49:34Z",
+  "last_evaluated_utc": "2026-12-13T01:11:13Z",
   "max_folds": 3,
   "prior_policy": "ASSUME_CRAP_UNTIL_GLASS_FALSIFIES_NULL",
   "schema": "atlas_micro_shannon_engine_ledger/v1",
