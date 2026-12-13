@@ -244,10 +244,39 @@
       "fold_2_glass_gate": {
         "bit_verdict": 1,
         "fouls_logged": [
+          "phase4_fold2_within_host_2x2_gemma4/math: disagreement_summary_k3 (0.3583) <= raw_diff_k3 (0.425) [compaction-drift foul]",
+          "phase4_fold2_within_host_2x2_gemma4/math: RW=10, drho=0.5991, tb_lift=-0.0917, sumK3=0.3583 vs rawK3=0.425 vs sc3=0.55",
+          "phase4_fold2_within_host_2x2_gemma4/science: RW=3, drho=0.2309, tb_lift=-0.0300, sumK3=0.52 vs rawK3=0.51 vs sc3=0.57",
           "phase4_fold2_within_host_2x2_qwen4b/math: disagreement_summary_k3 (0.2583) <= raw_diff_k3 (0.35) [compaction-drift foul]",
           "phase4_fold2_within_host_2x2_qwen4b/math: RW=3, drho=0.4874, tb_lift=-0.1083, sumK3=0.2583 vs rawK3=0.35 vs sc3=0.4583"
         ],
         "metrics": {
+          "phase4_fold2_within_host_2x2_gemma4": {
+            "math": {
+              "RW": 10,
+              "acc_cot1": 0.4917,
+              "acc_nocot": 0.1833,
+              "acc_raw_loop_k3": 0.425,
+              "acc_sc3": 0.55,
+              "acc_sum_loop_k3": 0.3583,
+              "acc_tb1": 0.4,
+              "delta_rho": 0.5991,
+              "delta_sum_minus_raw": -0.0667,
+              "passed": false
+            },
+            "science": {
+              "RW": 3,
+              "acc_cot1": 0.56,
+              "acc_nocot": 0.34,
+              "acc_raw_loop_k3": 0.51,
+              "acc_sc3": 0.57,
+              "acc_sum_loop_k3": 0.52,
+              "acc_tb1": 0.53,
+              "delta_rho": 0.2309,
+              "delta_sum_minus_raw": 0.01,
+              "passed": false
+            }
+          },
           "phase4_fold2_within_host_2x2_qwen4b": {
             "math": {
               "RW": 3,
@@ -369,7 +398,7 @@
     "fold_2": "Surgical 1-change counter-test on top foul + 0.8B Plausible-BS Generator Yardstick calibration -> re-gate",
     "fold_3": "Final seed / cross-arch / null confirmation -> HARD STOP: COMMIT_TO_4B_BREAKER or MOVE_TO_SECONDARY_FAIL_TICK"
   },
-  "last_evaluated_utc": "2026-12-13T02:58:49Z",
+  "last_evaluated_utc": "2026-12-13T05:04:37Z",
   "max_folds": 3,
   "prior_policy": "ASSUME_CRAP_UNTIL_GLASS_FALSIFIES_NULL",
   "schema": "atlas_micro_shannon_engine_ledger/v1",

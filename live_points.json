@@ -5,6 +5,154 @@
         "disagreement_summary_loop": {
           "curve": [
             {
+              "acc": 0.4917,
+              "cum_mean_toks": 180.7,
+              "delta_acc_pp": 0.0,
+              "k": 0,
+              "pp_per_100_extra_toks": 0.0
+            },
+            {
+              "acc": 0.325,
+              "cum_mean_toks": 405.9,
+              "delta_acc_pp": -16.67,
+              "k": 1,
+              "pp_per_100_extra_toks": -7.401
+            },
+            {
+              "acc": 0.35,
+              "cum_mean_toks": 621.5,
+              "delta_acc_pp": 2.5,
+              "k": 2,
+              "pp_per_100_extra_toks": 1.159
+            },
+            {
+              "acc": 0.3583,
+              "cum_mean_toks": 834.4,
+              "delta_acc_pp": 0.83,
+              "k": 3,
+              "pp_per_100_extra_toks": 0.39
+            }
+          ],
+          "knee_k": 0
+        },
+        "raw_diff_loop": {
+          "curve": [
+            {
+              "acc": 0.4917,
+              "cum_mean_toks": 180.7,
+              "delta_acc_pp": 0.0,
+              "k": 0,
+              "pp_per_100_extra_toks": 0.0
+            },
+            {
+              "acc": 0.425,
+              "cum_mean_toks": 364.5,
+              "delta_acc_pp": -6.67,
+              "k": 1,
+              "pp_per_100_extra_toks": -3.628
+            },
+            {
+              "acc": 0.4333,
+              "cum_mean_toks": 534.2,
+              "delta_acc_pp": 0.83,
+              "k": 2,
+              "pp_per_100_extra_toks": 0.489
+            },
+            {
+              "acc": 0.425,
+              "cum_mean_toks": 700.1,
+              "delta_acc_pp": -0.83,
+              "k": 3,
+              "pp_per_100_extra_toks": -0.5
+            }
+          ],
+          "knee_k": 0
+        }
+      },
+      "id": "phase4_fold2_within_host_2x2_gemma4_math",
+      "kind": "k_loop",
+      "label": "2x2 Loop (math)",
+      "url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_within_host_2x2_gemma4.json"
+    },
+    {
+      "data": {
+        "disagreement_summary_loop": {
+          "curve": [
+            {
+              "acc": 0.56,
+              "cum_mean_toks": 97.7,
+              "delta_acc_pp": 0.0,
+              "k": 0,
+              "pp_per_100_extra_toks": 0.0
+            },
+            {
+              "acc": 0.51,
+              "cum_mean_toks": 192.2,
+              "delta_acc_pp": -5.0,
+              "k": 1,
+              "pp_per_100_extra_toks": -5.29
+            },
+            {
+              "acc": 0.51,
+              "cum_mean_toks": 247.1,
+              "delta_acc_pp": 0.0,
+              "k": 2,
+              "pp_per_100_extra_toks": 0.0
+            },
+            {
+              "acc": 0.52,
+              "cum_mean_toks": 292.6,
+              "delta_acc_pp": 1.0,
+              "k": 3,
+              "pp_per_100_extra_toks": 2.197
+            }
+          ],
+          "knee_k": 0
+        },
+        "raw_diff_loop": {
+          "curve": [
+            {
+              "acc": 0.56,
+              "cum_mean_toks": 97.7,
+              "delta_acc_pp": 0.0,
+              "k": 0,
+              "pp_per_100_extra_toks": 0.0
+            },
+            {
+              "acc": 0.51,
+              "cum_mean_toks": 161.1,
+              "delta_acc_pp": -5.0,
+              "k": 1,
+              "pp_per_100_extra_toks": -7.89
+            },
+            {
+              "acc": 0.53,
+              "cum_mean_toks": 202.9,
+              "delta_acc_pp": 2.0,
+              "k": 2,
+              "pp_per_100_extra_toks": 4.788
+            },
+            {
+              "acc": 0.51,
+              "cum_mean_toks": 243.9,
+              "delta_acc_pp": -2.0,
+              "k": 3,
+              "pp_per_100_extra_toks": -4.88
+            }
+          ],
+          "knee_k": 0
+        }
+      },
+      "id": "phase4_fold2_within_host_2x2_gemma4_science",
+      "kind": "k_loop",
+      "label": "2x2 Loop (science)",
+      "url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_within_host_2x2_gemma4.json"
+    },
+    {
+      "data": {
+        "disagreement_summary_loop": {
+          "curve": [
+            {
               "acc": 0.4,
               "cum_mean_toks": 186.7,
               "delta_acc_pp": 0.0,
@@ -243,7 +391,7 @@
       "url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_xor8_science_qwen4b.json"
     }
   ],
-  "generated_utc": "2026-12-13T02:58:49Z",
+  "generated_utc": "2026-12-13T05:04:37Z",
   "horizon_512a_points": [
     {
       "id": "C1_HH10_PARITY",
@@ -591,6 +739,52 @@
       "verdict": "FALSE_MIRROR",
       "x_mcq_init": 0.7,
       "x_mcq_land": 0.9333
+    },
+    {
+      "delta": -0.0667,
+      "extra": {
+        "rho_c1_c2": 0.6501,
+        "rho_nc_c1": 0.051
+      },
+      "fold": 2,
+      "fouls": [],
+      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_within_host_2x2_gemma4.json",
+      "id": "phase4_fold2_within_host_2x2_gemma4_math",
+      "init_val": 0.4917,
+      "json_relpath": "evidence/phase4_fold2_within_host_2x2_gemma4.json",
+      "label": "F2 \u00b7 Within-Host 2x2 + Loop k<=3 (math, fold2_within_host_2x2_gemma4)",
+      "land_val": 0.425,
+      "metric": "math Acc",
+      "model": "gemma-4-E4B-it",
+      "regime": "Regime 2 (2x2 Cascade)",
+      "sha256": "82f135e1ac061373d94bdef1af3c84430677b5ce58962cbee8564b23a19f4458",
+      "status": "LANDED",
+      "verdict": "FALSE_MIRROR",
+      "x_mcq_init": 0.0,
+      "x_mcq_land": 0.0
+    },
+    {
+      "delta": -0.03,
+      "extra": {
+        "rho_c1_c2": 0.7395,
+        "rho_nc_c1": 0.5086
+      },
+      "fold": 2,
+      "fouls": [],
+      "github_blob_url": "https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_within_host_2x2_gemma4.json",
+      "id": "phase4_fold2_within_host_2x2_gemma4_science",
+      "init_val": 0.56,
+      "json_relpath": "evidence/phase4_fold2_within_host_2x2_gemma4.json",
+      "label": "F2 \u00b7 Within-Host 2x2 + Loop k<=3 (science, fold2_within_host_2x2_gemma4)",
+      "land_val": 0.53,
+      "metric": "science Acc",
+      "model": "gemma-4-E4B-it",
+      "regime": "Regime 2 (2x2 Cascade)",
+      "sha256": "82f135e1ac061373d94bdef1af3c84430677b5ce58962cbee8564b23a19f4458",
+      "status": "LANDED",
+      "verdict": "FALSE_MIRROR",
+      "x_mcq_init": 0.0,
+      "x_mcq_land": 0.0
     },
     {
       "delta": -0.05,

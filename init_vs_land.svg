@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="920" height="1124" viewBox="0 0 920 1124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-<rect width="920" height="1124" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="920" height="1224" viewBox="0 0 920 1224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="920" height="1224" fill="#ffffff"/>
 <text x="20" y="28" font-size="17" font-weight="700" fill="#1f2328">Phase 4 (4B Core) Live Fill: Init (Hollow) &#x2192; Land (Solid) — Click Any Dot to Open Evidence JSON</text>
-<text x="20" y="48" font-size="12" fill="#57606a">Generated deterministically from verified JSONs on disk (2026-12-13T02:58:49Z). Green=TRUE_MIRROR | Red=FALSE_MIRROR | Amber=IN_FLIGHT.</text>
-<line x1="36.0" x2="36.0" y1="70" y2="1098" stroke="#eaeef2"/>
+<text x="20" y="48" font-size="12" fill="#57606a">Generated deterministically from verified JSONs on disk (2026-12-13T05:04:37Z). Green=TRUE_MIRROR | Red=FALSE_MIRROR | Amber=IN_FLIGHT.</text>
+<line x1="36.0" x2="36.0" y1="70" y2="1198" stroke="#eaeef2"/>
 <text x="36.0" y="64" font-size="11" fill="#656d76" text-anchor="middle">0%</text>
-<line x1="248.0" x2="248.0" y1="70" y2="1098" stroke="#eaeef2"/>
+<line x1="248.0" x2="248.0" y1="70" y2="1198" stroke="#eaeef2"/>
 <text x="248.0" y="64" font-size="11" fill="#656d76" text-anchor="middle">25%</text>
-<line x1="460.0" x2="460.0" y1="70" y2="1098" stroke="#eaeef2"/>
+<line x1="460.0" x2="460.0" y1="70" y2="1198" stroke="#eaeef2"/>
 <text x="460.0" y="64" font-size="11" fill="#656d76" text-anchor="middle">50%</text>
-<line x1="672.0" x2="672.0" y1="70" y2="1098" stroke="#eaeef2"/>
+<line x1="672.0" x2="672.0" y1="70" y2="1198" stroke="#eaeef2"/>
 <text x="672.0" y="64" font-size="11" fill="#656d76" text-anchor="middle">75%</text>
-<line x1="884.0" x2="884.0" y1="70" y2="1098" stroke="#eaeef2"/>
+<line x1="884.0" x2="884.0" y1="70" y2="1198" stroke="#eaeef2"/>
 <text x="884.0" y="64" font-size="11" fill="#656d76" text-anchor="middle">100%</text>
 <a xlink:href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c1_hh_ctrl_10k_4b.json" href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_ac4b_c1_hh_ctrl_10k_4b.json" target="_top"><title>C1_HH10_D16 | OOD Parity d=16 | TRUE_MIRROR | fouls=[&#x27;X_mcq drift &gt; 5pp (0.5833 vs vanilla 0.7167)&#x27;] | evidence/phase4_ac4b_c1_hh_ctrl_10k_4b.json</title>
 <text x="20" y="98" font-size="12.5" font-weight="600" fill="#1f2328">[F1] C1 · Zero-Init HH 10K vs Matched Ctrl (Parity d=16)</text>
@@ -109,46 +109,60 @@
 <circle cx="180.2" cy="764" r="5.5" fill="#ffffff" stroke="#656d76" stroke-width="2"/>
 <circle cx="214.1" cy="764" r="6.5" fill="#cf222e" stroke="#ffffff" stroke-width="1.2"/>
 </a>
+<a xlink:href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_within_host_2x2_gemma4.json" href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_within_host_2x2_gemma4.json" target="_top"><title>phase4_fold2_within_host_2x2_gemma4_math | math Acc | FALSE_MIRROR | fouls=[] | evidence/phase4_fold2_within_host_2x2_gemma4.json</title>
+<text x="20" y="798" font-size="12.5" font-weight="600" fill="#1f2328">[F2] F2 · Within-Host 2x2 + Loop k&lt;=3 (math, fold2_within_host_2x2_gemma4)</text>
+<text x="900" y="798" font-size="12" font-weight="600" fill="#cf222e" text-anchor="end">49.2% &#x2192; 42.5%  (-6.7 pp · FALSE_MIRROR)</text>
+<line x1="453.0" x2="396.4" y1="814" y2="814" stroke="#cf222e" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="453.0" cy="814" r="5.5" fill="#ffffff" stroke="#656d76" stroke-width="2"/>
+<circle cx="396.4" cy="814" r="6.5" fill="#cf222e" stroke="#ffffff" stroke-width="1.2"/>
+</a>
+<a xlink:href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_within_host_2x2_gemma4.json" href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_within_host_2x2_gemma4.json" target="_top"><title>phase4_fold2_within_host_2x2_gemma4_science | science Acc | FALSE_MIRROR | fouls=[] | evidence/phase4_fold2_within_host_2x2_gemma4.json</title>
+<text x="20" y="848" font-size="12.5" font-weight="600" fill="#1f2328">[F2] F2 · Within-Host 2x2 + Loop k&lt;=3 (science, fold2_within_host_2x2_gemma4)</text>
+<text x="900" y="848" font-size="12" font-weight="600" fill="#cf222e" text-anchor="end">56.0% &#x2192; 53.0%  (-3.0 pp · FALSE_MIRROR)</text>
+<line x1="510.9" x2="485.4" y1="864" y2="864" stroke="#cf222e" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="510.9" cy="864" r="5.5" fill="#ffffff" stroke="#656d76" stroke-width="2"/>
+<circle cx="485.4" cy="864" r="6.5" fill="#cf222e" stroke="#ffffff" stroke-width="1.2"/>
+</a>
 <a xlink:href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_within_host_2x2_qwen4b.json" href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_within_host_2x2_qwen4b.json" target="_top"><title>phase4_fold2_within_host_2x2_qwen4b_math | math Acc | FALSE_MIRROR | fouls=[] | evidence/phase4_fold2_within_host_2x2_qwen4b.json</title>
-<text x="20" y="798" font-size="12.5" font-weight="600" fill="#1f2328">[F2] F2 · Within-Host 2x2 + Loop k&lt;=3 (math, fold2_within_host_2x2_qwen4b)</text>
-<text x="900" y="798" font-size="12" font-weight="600" fill="#cf222e" text-anchor="end">40.0% &#x2192; 35.0%  (-5.0 pp · FALSE_MIRROR)</text>
-<line x1="375.2" x2="332.8" y1="814" y2="814" stroke="#cf222e" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round"/>
-<circle cx="375.2" cy="814" r="5.5" fill="#ffffff" stroke="#656d76" stroke-width="2"/>
-<circle cx="332.8" cy="814" r="6.5" fill="#cf222e" stroke="#ffffff" stroke-width="1.2"/>
+<text x="20" y="898" font-size="12.5" font-weight="600" fill="#1f2328">[F2] F2 · Within-Host 2x2 + Loop k&lt;=3 (math, fold2_within_host_2x2_qwen4b)</text>
+<text x="900" y="898" font-size="12" font-weight="600" fill="#cf222e" text-anchor="end">40.0% &#x2192; 35.0%  (-5.0 pp · FALSE_MIRROR)</text>
+<line x1="375.2" x2="332.8" y1="914" y2="914" stroke="#cf222e" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="375.2" cy="914" r="5.5" fill="#ffffff" stroke="#656d76" stroke-width="2"/>
+<circle cx="332.8" cy="914" r="6.5" fill="#cf222e" stroke="#ffffff" stroke-width="1.2"/>
 </a>
 <a xlink:href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_within_host_2x2_qwen4b.json" href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_within_host_2x2_qwen4b.json" target="_top"><title>phase4_fold2_within_host_2x2_qwen4b_science | science Acc | TRUE_MIRROR | fouls=[] | evidence/phase4_fold2_within_host_2x2_qwen4b.json</title>
-<text x="20" y="848" font-size="12.5" font-weight="600" fill="#1f2328">[F2] F2 · Within-Host 2x2 + Loop k&lt;=3 (science, fold2_within_host_2x2_qwen4b)</text>
-<text x="900" y="848" font-size="12" font-weight="600" fill="#1a7f37" text-anchor="end">56.0% &#x2192; 60.0%  (+4.0 pp · TRUE_MIRROR)</text>
-<line x1="510.9" x2="544.8" y1="864" y2="864" stroke="#1a7f37" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round"/>
-<circle cx="510.9" cy="864" r="5.5" fill="#ffffff" stroke="#656d76" stroke-width="2"/>
-<circle cx="544.8" cy="864" r="6.5" fill="#1a7f37" stroke="#ffffff" stroke-width="1.2"/>
+<text x="20" y="948" font-size="12.5" font-weight="600" fill="#1f2328">[F2] F2 · Within-Host 2x2 + Loop k&lt;=3 (science, fold2_within_host_2x2_qwen4b)</text>
+<text x="900" y="948" font-size="12" font-weight="600" fill="#1a7f37" text-anchor="end">56.0% &#x2192; 60.0%  (+4.0 pp · TRUE_MIRROR)</text>
+<line x1="510.9" x2="544.8" y1="964" y2="964" stroke="#1a7f37" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="510.9" cy="964" r="5.5" fill="#ffffff" stroke="#656d76" stroke-width="2"/>
+<circle cx="544.8" cy="964" r="6.5" fill="#1a7f37" stroke="#ffffff" stroke-width="1.2"/>
 </a>
 <a xlink:href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_loop_mode2_a_qwen4b.json" href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_loop_mode2_a_qwen4b.json" target="_top"><title>phase4_fold2_loop_mode2_a_qwen4b | Silent State Y_all | FALSE_MIRROR | fouls=[&#x27;s0=0.0 dx=0.0666 dy=+0.1077&#x27;] | evidence/phase4_fold2_loop_mode2_a_qwen4b.json</title>
-<text x="20" y="898" font-size="12.5" font-weight="600" fill="#1f2328">[F2] F2 · Mode-2 Silent early_half Loop K=3 vs K=1 (fold2_loop_mode2_a_qwen4b)</text>
-<text x="900" y="898" font-size="12" font-weight="600" fill="#cf222e" text-anchor="end">38.2% &#x2192; 49.0%  (+10.8 pp · FALSE_MIRROR)</text>
-<line x1="359.9" x2="451.2" y1="914" y2="914" stroke="#cf222e" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round"/>
-<circle cx="359.9" cy="914" r="5.5" fill="#ffffff" stroke="#656d76" stroke-width="2"/>
-<circle cx="451.2" cy="914" r="6.5" fill="#cf222e" stroke="#ffffff" stroke-width="1.2"/>
+<text x="20" y="998" font-size="12.5" font-weight="600" fill="#1f2328">[F2] F2 · Mode-2 Silent early_half Loop K=3 vs K=1 (fold2_loop_mode2_a_qwen4b)</text>
+<text x="900" y="998" font-size="12" font-weight="600" fill="#cf222e" text-anchor="end">38.2% &#x2192; 49.0%  (+10.8 pp · FALSE_MIRROR)</text>
+<line x1="359.9" x2="451.2" y1="1014" y2="1014" stroke="#cf222e" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="359.9" cy="1014" r="5.5" fill="#ffffff" stroke="#656d76" stroke-width="2"/>
+<circle cx="451.2" cy="1014" r="6.5" fill="#cf222e" stroke="#ffffff" stroke-width="1.2"/>
 </a>
 <a xlink:href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_loop_mode2_b_mirror_qwen4b.json" href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_loop_mode2_b_mirror_qwen4b.json" target="_top"><title>phase4_fold2_loop_mode2_b_mirror_qwen4b | Silent State Y_all | FALSE_MIRROR | fouls=[&#x27;s0=0.0 dx=0.0166 dy=+0.0972&#x27;] | evidence/phase4_fold2_loop_mode2_b_mirror_qwen4b.json</title>
-<text x="20" y="948" font-size="12.5" font-weight="600" fill="#1f2328">[F2] F2 · Mode-2 Silent early_half Loop K=3 vs K=1 (fold2_loop_mode2_b_mirror_qwen4b)</text>
-<text x="900" y="948" font-size="12" font-weight="600" fill="#cf222e" text-anchor="end">31.2% &#x2192; 41.0%  (+9.7 pp · FALSE_MIRROR)</text>
-<line x1="301.0" x2="383.4" y1="964" y2="964" stroke="#cf222e" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round"/>
-<circle cx="301.0" cy="964" r="5.5" fill="#ffffff" stroke="#656d76" stroke-width="2"/>
-<circle cx="383.4" cy="964" r="6.5" fill="#cf222e" stroke="#ffffff" stroke-width="1.2"/>
+<text x="20" y="1048" font-size="12.5" font-weight="600" fill="#1f2328">[F2] F2 · Mode-2 Silent early_half Loop K=3 vs K=1 (fold2_loop_mode2_b_mirror_qwen4b)</text>
+<text x="900" y="1048" font-size="12" font-weight="600" fill="#cf222e" text-anchor="end">31.2% &#x2192; 41.0%  (+9.7 pp · FALSE_MIRROR)</text>
+<line x1="301.0" x2="383.4" y1="1064" y2="1064" stroke="#cf222e" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="301.0" cy="1064" r="5.5" fill="#ffffff" stroke="#656d76" stroke-width="2"/>
+<circle cx="383.4" cy="1064" r="6.5" fill="#cf222e" stroke="#ffffff" stroke-width="1.2"/>
 </a>
 <a xlink:href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_xor8_math_qwen4b.json" href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_xor8_math_qwen4b.json" target="_top"><title>phase4_fold2_xor8_math_qwen4b | Error AUROC | FALSE_MIRROR | fouls=[] | evidence/phase4_fold2_xor8_math_qwen4b.json</title>
-<text x="20" y="998" font-size="12.5" font-weight="600" fill="#1f2328">[F2] F2 · 8-State (v0,v+,v-) + 16-Gate Bool (math)</text>
-<text x="900" y="998" font-size="12" font-weight="600" fill="#cf222e" text-anchor="end">87.7% &#x2192; 88.9%  (+1.2 pp · FALSE_MIRROR)</text>
-<line x1="779.4" x2="790.0" y1="1014" y2="1014" stroke="#cf222e" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round"/>
-<circle cx="779.4" cy="1014" r="5.5" fill="#ffffff" stroke="#656d76" stroke-width="2"/>
-<circle cx="790.0" cy="1014" r="6.5" fill="#cf222e" stroke="#ffffff" stroke-width="1.2"/>
+<text x="20" y="1098" font-size="12.5" font-weight="600" fill="#1f2328">[F2] F2 · 8-State (v0,v+,v-) + 16-Gate Bool (math)</text>
+<text x="900" y="1098" font-size="12" font-weight="600" fill="#cf222e" text-anchor="end">87.7% &#x2192; 88.9%  (+1.2 pp · FALSE_MIRROR)</text>
+<line x1="779.4" x2="790.0" y1="1114" y2="1114" stroke="#cf222e" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="779.4" cy="1114" r="5.5" fill="#ffffff" stroke="#656d76" stroke-width="2"/>
+<circle cx="790.0" cy="1114" r="6.5" fill="#cf222e" stroke="#ffffff" stroke-width="1.2"/>
 </a>
 <a xlink:href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_xor8_science_qwen4b.json" href="https://github.com/Atlas3DSS/PVF-T-0/blob/main/evidence/phase4_fold2_xor8_science_qwen4b.json" target="_top"><title>phase4_fold2_xor8_science_qwen4b | Error AUROC | FALSE_MIRROR | fouls=[] | evidence/phase4_fold2_xor8_science_qwen4b.json</title>
-<text x="20" y="1048" font-size="12.5" font-weight="600" fill="#1f2328">[F2] F2 · 8-State (v0,v+,v-) + 16-Gate Bool (science)</text>
-<text x="900" y="1048" font-size="12" font-weight="600" fill="#cf222e" text-anchor="end">84.7% &#x2192; 84.5%  (-0.2 pp · FALSE_MIRROR)</text>
-<line x1="754.0" x2="752.6" y1="1064" y2="1064" stroke="#cf222e" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round"/>
-<circle cx="754.0" cy="1064" r="5.5" fill="#ffffff" stroke="#656d76" stroke-width="2"/>
-<circle cx="752.6" cy="1064" r="6.5" fill="#cf222e" stroke="#ffffff" stroke-width="1.2"/>
+<text x="20" y="1148" font-size="12.5" font-weight="600" fill="#1f2328">[F2] F2 · 8-State (v0,v+,v-) + 16-Gate Bool (science)</text>
+<text x="900" y="1148" font-size="12" font-weight="600" fill="#cf222e" text-anchor="end">84.7% &#x2192; 84.5%  (-0.2 pp · FALSE_MIRROR)</text>
+<line x1="754.0" x2="752.6" y1="1164" y2="1164" stroke="#cf222e" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="754.0" cy="1164" r="5.5" fill="#ffffff" stroke="#656d76" stroke-width="2"/>
+<circle cx="752.6" cy="1164" r="6.5" fill="#cf222e" stroke="#ffffff" stroke-width="1.2"/>
 </a>
 </svg>
