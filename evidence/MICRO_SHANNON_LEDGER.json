@@ -47,7 +47,14 @@
             "ood_mmlu_base_mean": 0.5516,
             "ood_mmlu_best_s_mean": 0.6276
           },
-          "gemma4_late_ctrl": null,
+          "gemma4_late_ctrl": {
+            "id_s05_final_mean": 0.945,
+            "id_s05_verdict_mean": 0.99,
+            "id_s05_verdict_std": 0.0,
+            "max_s0_diff": 0.0,
+            "ood_mmlu_base_mean": 0.5516,
+            "ood_mmlu_best_s_mean": 0.6396
+          },
           "qwen4b_eh3": {
             "id_s05_final_mean": 0.9767,
             "id_s05_verdict_mean": 1.0,
@@ -362,7 +369,7 @@
     "fold_2": "Surgical 1-change counter-test on top foul + 0.8B Plausible-BS Generator Yardstick calibration -> re-gate",
     "fold_3": "Final seed / cross-arch / null confirmation -> HARD STOP: COMMIT_TO_4B_BREAKER or MOVE_TO_SECONDARY_FAIL_TICK"
   },
-  "last_evaluated_utc": "2026-12-13T01:55:02Z",
+  "last_evaluated_utc": "2026-12-13T02:58:49Z",
   "max_folds": 3,
   "prior_policy": "ASSUME_CRAP_UNTIL_GLASS_FALSIFIES_NULL",
   "schema": "atlas_micro_shannon_engine_ledger/v1",
